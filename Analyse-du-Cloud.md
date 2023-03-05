@@ -12,4 +12,4 @@
 
 
 ***
-_L'analyse du Cloud est effectuée par GROTARD Amaury._
+> Analyse rédigée par GROTARD Amaury.
