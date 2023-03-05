@@ -14,7 +14,10 @@ D'autres demandes optionnelles et connexes au temps disponible ont été mention
 * un système de gestion de fichiers partagés.
 
 # 3. Identification des besoins techniques
-
+À l'aide des besoins fonctionnels, on peut identifier les besoins techniques qui en découlent, tels que:
+* la location d'un service d'hébergement;
+* la séparation des services en conteneurs;
+* la mise en place d'un VPN pour accéder aux services internes.
 
 # 4. Identification des choix architecturaux
 
