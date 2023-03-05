@@ -6,5 +6,5 @@
   * [Analyse du Web](https://github.com/Amauryeen/EPHEC_projet_admin_2023/wiki/Analyse-du-Web)
   
 # Schémas
-  * [Schéma de l'infrastructure de conteneurisation](https://github.com/Amauryeen/EPHEC_projet_admin_2023/wiki/Sch%C3%A9ma-de-l'infrastructure-de-conteneurisation)
   * [Schéma du réseau WoodyToys](https://github.com/Amauryeen/EPHEC_projet_admin_2023/wiki/Sch%C3%A9ma-du-r%C3%A9seau-WoodyToys)
+  * [Schéma de l'infrastructure de conteneurisation](https://github.com/Amauryeen/EPHEC_projet_admin_2023/wiki/Sch%C3%A9ma-de-l'infrastructure-de-conteneurisation)
