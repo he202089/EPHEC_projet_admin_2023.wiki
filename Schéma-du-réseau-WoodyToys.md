@@ -5,5 +5,5 @@
 
 
 ***
-Le schéma original peut être visionné sur le [Figma](https://www.figma.com/file/WE27iWD6sILDpLd6VhW4nR/Sch%C3%A9ma-r%C3%A9seau?t=6WUwh4wOcGh8OdeS-1).
+Le schéma original peut être visionné sur le [Figma](https://www.figma.com/file/WE27iWD6sILDpLd6VhW4nR/Sch%C3%A9ma-r%C3%A9seau?t=6WUwh4wOcGh8OdeS-1), où il est disponible en qualité complète.
 > Designé par GROTARD Amaury avec l'aide de JEBBARI Mounir et EVERARD Matthew.
