@@ -5,12 +5,12 @@ Cette analyse sert de réflexion approfondie quant au choix de la solution d'hé
 Le client a mentionné une multitude de demandes qu'il souhaite voir réalisées dans le cadre du projet, telles que:
 * un hébergement délocalisé;
 * les services conteneurisés sur l'hébergement;
-* un accès aux services internes malgré l'hébergement délocalisé;
+* un accès aux services internes malgré l'hébergement délocalisé.
 
 D'autres demandes optionnelles et connexes au temps disponible ont été mentionnées, telles que:
 * une réflexion sur le respect du développement durable et de l'écologie;
 * un déploiement automatique de l'infrastructure complète sur base de fichiers de configuration;
-* un système centralisé de monitoring de l’infrastructure
+* un système centralisé de monitoring de l’infrastructure.
 
 # 3. Identification des besoins techniques
 
