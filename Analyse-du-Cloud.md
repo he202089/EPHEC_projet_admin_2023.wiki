@@ -9,3 +9,7 @@
 # 5. Conclusion
 
 # 6. Bibliographie
+
+
+***
+_L'analyse du Cloud est effectuée par GROTARD Amaury._
