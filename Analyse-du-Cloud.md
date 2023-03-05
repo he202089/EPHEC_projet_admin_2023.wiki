@@ -1,4 +1,5 @@
 # 1. Introduction
+Cette analyse sert de réflexion approfondie quant au choix de la solution d'hébergement qui sera utilisée pour faire fonctionner les différents services du projet.
 
 # 2. Identification des besoins fonctionnels
 
