@@ -10,7 +10,8 @@ Le client a mentionné une multitude de demandes qu'il souhaite voir réalisées
 D'autres demandes optionnelles et connexes au temps disponible ont été mentionnées, telles que:
 * une réflexion sur le respect du développement durable et de l'écologie;
 * un déploiement automatique de l'infrastructure complète sur base de fichiers de configuration;
-* un système centralisé de monitoring de l’infrastructure.
+* un système centralisé de monitoring de l’infrastructure;
+* un système de gestion de fichiers partagés.
 
 # 3. Identification des besoins techniques
 
