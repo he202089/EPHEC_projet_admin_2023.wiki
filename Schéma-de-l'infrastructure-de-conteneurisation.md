@@ -12,5 +12,5 @@ Les services sont séparés sur deux serveurs dédiés virtuels différents:
    * contient les utilisateurs du réseau;
 
 ***
-Le schéma original peut être visionné sur [Figma](https://www.figma.com/file/vsCMnKaXy7CUD0gWHKXNEQ/Sch%C3%A9ma-infrastructure?node-id=1%3A3&t=YJ6zSPWkhfDENfRd-1), où il est disponible en qualité complète.
+Le schéma original peut être visionné sur [Figma](https://www.figma.com/file/WE27iWD6sILDpLd6VhW4nR/Sch%C3%A9mas?node-id=0%3A1&t=ToLUqJuGsIIDGv6L-1), où il est disponible en qualité complète.
 > Designé par GROTARD Amaury avec l'aide de JEBBARI Mounir et EVERARD Matthew lors d'une réunion distancielle.
