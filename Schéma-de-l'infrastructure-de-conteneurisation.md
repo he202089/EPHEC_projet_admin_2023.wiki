@@ -3,13 +3,13 @@
 
 # 2. Explications
 Les services sont séparés sur deux serveurs dédiés virtuels différents:
-* serveur DMZ
-   * accessible de l'intérieur et de l'extérieur
-   * contient les services qui sont disponibles pour tout le monde
-* serveur LAN
-   * accessible de l'intérieur mais pas de l'extérieur
-   * contient les services accessibles uniquement depuis l'intérieur du réseau
-   * contient les utilisateurs du réseau
+* serveur DMZ:
+   * accessible de l'intérieur et de l'extérieur;
+   * contient les services qui sont disponibles pour tout le monde.
+* serveur LAN:
+   * accessible de l'intérieur mais pas de l'extérieur;
+   * contient les services accessibles uniquement depuis l'intérieur du réseau;
+   * contient les utilisateurs du réseau;
 
 ***
 Le schéma original peut être visionné sur [Figma](https://www.figma.com/file/vsCMnKaXy7CUD0gWHKXNEQ/Sch%C3%A9ma-infrastructure?node-id=1%3A3&t=YJ6zSPWkhfDENfRd-1), où il est disponible en qualité complète.
