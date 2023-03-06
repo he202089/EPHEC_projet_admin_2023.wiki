@@ -8,5 +8,5 @@ Le réseau est séparé en 3 zones principales:
 * une zone utilisateurs: elle contient les utilisateurs à l'intérieur du réseau.
 
 ***
-Le schéma original peut être visionné sur [Figma](https://www.figma.com/file/WE27iWD6sILDpLd6VhW4nR/Sch%C3%A9mas?node-id=0%3A1&t=ToLUqJuGsIIDGv6L-1), où il est disponible en qualité complète.
+Le schéma original peut être visionné sur [Figma](https://www.figma.com/file/WE27iWD6sILDpLd6VhW4nR/Sch%C3%A9mas?node-id=1%3A3&t=BLFYad82c4Uw8H1u-1), où il est disponible en qualité complète.
 > Designé par GROTARD Amaury avec l'aide de JEBBARI Mounir et EVERARD Matthew lors d'une réunion distancielle.
