@@ -1,5 +1,5 @@
 # 1. Aperçu du schéma
-![Schéma de l'infrastructure de conteneurisation](https://user-images.githubusercontent.com/32741920/223079151-c7b64025-204c-4311-adea-143f45371fc3.png)
+![Schéma de l'infrastructure de conteneurisation (1)](https://user-images.githubusercontent.com/32741920/223083754-406e2913-2b6d-40e6-bed1-20486ebc60f9.png)
 
 # 2. Explications
 Les services sont séparés sur deux serveurs dédiés virtuels différents:
