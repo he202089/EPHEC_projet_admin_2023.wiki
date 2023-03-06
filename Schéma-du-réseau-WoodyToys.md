@@ -1,5 +1,5 @@
 # 1. Aperçu du schéma
-![Schéma du réseau](https://user-images.githubusercontent.com/32741920/223126228-ece27cd9-b3d1-45aa-b493-694a44af9306.svg)
+![Schéma du réseau](https://user-images.githubusercontent.com/32741920/223151395-16f18309-abbe-4908-9dbd-3d78ccfa469a.png)
 
 # 2. Explications
 Le réseau est séparé en 3 zones principales:
