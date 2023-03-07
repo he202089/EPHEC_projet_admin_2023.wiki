@@ -46,9 +46,9 @@ Des exemples de prompts utilisés sont:
 * Quels sont les services de cloud computing qui existent? Le VPS en fait-il partie? [1][2]
 
 ## 7.2. Références
-[1] https://www.cisco.com/c/fr_fr/solutions/cloud/what-is-cloud-computing.html#~les-services-de-cloud-computing, consulté le 7 mars 2023
-[2] https://azure.microsoft.com/fr-fr/resources/cloud-computing-dictionary/what-is-cloud-computing/, consulté le 7 mars 2023
-[3] https://www.datacenters.com/news/what-is-the-difference-between-vps-and-cloud-iaas, consulté le 7 mars 2023, publié le 3 avril 2015
+[1] [cisco.com](https://www.cisco.com/c/fr_fr/solutions/cloud/what-is-cloud-computing.html#~les-services-de-cloud-computing), consulté le 7 mars 2023
+[2] [azure.microsoft.com](https://azure.microsoft.com/fr-fr/resources/cloud-computing-dictionary/what-is-cloud-computing/), consulté le 7 mars 2023
+[3] [datacenters.com](https://www.datacenters.com/news/what-is-the-difference-between-vps-and-cloud-iaas), consulté le 7 mars 2023, publié le 3 avril 2015
 
 ***
 > Analyse rédigée par GROTARD Amaury.
