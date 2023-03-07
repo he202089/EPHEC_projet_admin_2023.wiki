@@ -44,7 +44,7 @@ Pour satisfaire à l'utilisation de conteneurs, il faut apporter une réflexion 
 * le **Software as a Service**: avec ce service, c'est l'hébergeur cloud qui gère les applications et et l'infrastructure utilisée. [1][2]
 
 ## 4.2.1. Choix du service cloud
-Le SaaS n'est pas un choix pertinent. L'hébergeur cloud gère tout, ce qui ne nous est pas pratique pour mettre en place les conteneurs. Le PaaS quant à lui peut être un choix intéressant, mais nous préfèrerons un autre type. L'IaaS est le meilleur des trois services pour notre utilisation, cependant il implique un budget élevé ainsi qu'un gâchis de ressources. Il n'est pas nécessaire d'avoir un serveur complet dans ce cas. **C'est pourquoi on va préférer un VPS**, sorte de IaaS, qui est moins flexible mais plus léger. L'utilisation d'un VPS permet de ne louer que ce que l'on a besoin sans aller dans le superflu, ce qui est une bonne solution pour contribuer à consommer le moins de ressources possibles.
+Le SaaS n'est pas un choix pertinent. L'hébergeur cloud gère tout, ce qui ne nous est pas pratique pour mettre en place les conteneurs. Le PaaS quant à lui peut être un choix intéressant, mais nous préfèrerons un autre type. L'IaaS est le meilleur des trois services pour notre utilisation, cependant il implique un budget élevé ainsi qu'un gâchis de ressources. Il n'est pas nécessaire d'avoir un serveur complet dans ce cas. **C'est pourquoi on va préférer un VPS**, sorte de IaaS, qui est moins flexible mais plus léger. L'utilisation d'un VPS permet de ne louer que ce que l'on a besoin sans aller dans le superflu, ce qui est une bonne solution pour contribuer à consommer le moins de ressources possibles. Nous allons utiliser deux VPS différents, un qui gèrera la DMZ et un autre qui gèrera l'Intranet. Nous privilégierons la puissance pour le VPS de la DMZ. 
 
 # 5. Choix des solutions d'hébergement
 
@@ -66,6 +66,7 @@ Nous choisirons le dernier, **Something.Host**, pour plusieurs raisons:
 
 # 6. Conclusion
 
+Dans le cadre du projet, nous utiliserons donc deux VPS loués chez Something.Host. L'un servira à la DMZ (zone publique) et l'autre servira à l'Intranet (zone privée), le premier étant le plus puissant pour assurer une bonne expérience aux clients de WT. 
 
 # 7. Bibliographie
 
