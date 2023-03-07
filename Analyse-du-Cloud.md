@@ -48,6 +48,21 @@ Le SaaS n'est pas un choix pertinent. L'hébergeur cloud gère tout, ce qui ne n
 
 # 5. Choix des solutions d'hébergement
 
+Nous cherchons donc un hébergeur cloud de VPS. Plusieurs options s'offrent à nous, telles que:
+* Hostinger;
+* LWS;
+* OVH;
+* PlanetHoster;
+* IONOS;
+* AWS;
+* Microsoft Azure;
+* Google Cloud;
+* Something.Host;
+
+Nous choisirons le dernier, **Something.Host**, pour plusieurs raisons:
+* son coût: les VPS sont très peu onéreux et les coûts sont adaptés à nos besoins; [6]
+* la puissance: les VPS sont très puissants, disposants d'une offre "Epyc", utilisant des processeurs AMD Epyc; [6]
+* l'intérêt écologique: les VPS sont loués chez Hetzner, qui a un intérêt particulier pour le bien-être de la planète. [7]
 
 # 6. Conclusion
 
@@ -59,9 +74,10 @@ Le SaaS n'est pas un choix pertinent. L'hébergeur cloud gère tout, ce qui ne n
 Une intelligence artificielle _(Bing AI)_ a été utilisée afin de simplifier les recherches. Cette intelligence artificielle utilise le moteur de recherche _Bing_ afin d'effectuer ses recherches. Chaque demande est accompagnée des sources d'où elle provient. J'ai pris le soin de vérifier si les sources qu'elle utilise sont fiables et utiles à cette analyse. Je ne me suis pas basé sur ce que l'intelligence artificielle me disait mais plutôt sur les sources qu'elle me fournissait. En faire usage me permet d'être mieux compris et de plus vite rassembler les informations utiles.
 
 Des exemples de prompts utilisés sont:
+* (4.1.) Quels outils permettent de définir et exécuter des applications multi-conteneurs? [4][5]
 * (4.2.) Quels sont les services de cloud computing qui existent? [1][2]
 * (4.2.) Le VPS fait-il partie de l'IaaS? [3]
-* (4.1.) Quels outils permettent de définir et exécuter des applications multi-conteneurs? [4][5]
+* (5.1.) Quels sont les meilleurs hébergeurs cloud de VPS?
 
 ## 7.2. Références
 
@@ -70,6 +86,8 @@ Des exemples de prompts utilisés sont:
 3. [datacenters.com](https://www.datacenters.com/news/what-is-the-difference-between-vps-and-cloud-iaas), consulté le 7 mars 2023, publié le 3 avril 2015
 4. [docs.docker.com](https://docs.docker.com/get-started/orchestration/), consulté le 7 mars 2023, dernier màj le 31 janvier 2023
 5. [geekflare.com](https://geekflare.com/fr/container-orchestration-software/), consulté le 7 mars 2023
+6. [something.host](https://something.host/en/products/vps/), consulté le 7 mars 2023
+7. [hetzner.com](https://www.hetzner.com/unternehmen/umweltschutz/), consulté le 7 mars 2023
 
 ***
 > Analyse rédigée par GROTARD Amaury.
