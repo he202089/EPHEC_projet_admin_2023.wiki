@@ -24,7 +24,16 @@ D'autres demandes optionnelles et connexes au temps disponible ont été mention
 
 # 4. Identification des choix architecturaux
 
-## 4.1. Orchestration des conteneurs
+## 4.1. Orchestration de conteneurs
+
+Afin de faciliter l'utilisation des conteneurs, nous avons besoin d'un outil qui permet de définir et exécuter les services, tout en pouvant fonctionner entre eux. Plusieurs s'offrent à nous:
+* **Docker Compose**: il décrit différents groupes de services interconnectés qui partagent des éléments entre eux. Il est très simple à mettre en place; [5]
+* **Docker Swarm**: il permet de créer des essaims de conteneurs. Chaque essaim a un leader qui orchestre les autres conteneurs dans l'essaim; [4][5]
+* **Kubernetes**: il permet de configurer et automatiser le déploiement de conteneurs Il disponible de mise en échelle et d'une gestion de la charge de travail. [4][5]
+
+### 4.1.2. Choix de l'orchestrateur
+
+Docker Swarm n'est pas utile ici, puisqu'il n'est pas nécessaire de créer une grande quantité de conteneurs ou de s'étendre. Kubernetes, quant à lui, est très complexe à apprendre et plus adapté à de gros projets avec mise en échelle. Pour sa simplicité et sa pertinence avec le projet, nous utiliserons Docker Compose.
 
 ## 4.2. Services cloud
 
@@ -50,14 +59,17 @@ Le SaaS n'est pas un choix pertinent. L'hébergeur cloud gère tout, ce qui ne n
 Une intelligence artificielle _(Bing AI)_ a été utilisée afin de simplifier les recherches. Cette intelligence artificielle utilise le moteur de recherche _Bing_ afin d'effectuer ses recherches. Chaque demande est accompagnée des sources d'où elle provient. J'ai pris le soin de vérifier si les sources qu'elle utilise sont fiables et utiles à cette analyse. Je ne me suis pas basé sur ce que l'intelligence artificielle me disait mais plutôt sur les sources qu'elle me fournissait. En faire usage me permet d'être mieux compris et de plus vite rassembler les informations utiles.
 
 Des exemples de prompts utilisés sont:
-* Quels sont les services de cloud computing qui existent? [1][2]
-* Le VPS fait-il partie de l'IaaS? [3]
+* (4.2.) Quels sont les services de cloud computing qui existent? [1][2]
+* (4.2.) Le VPS fait-il partie de l'IaaS? [3]
+* (4.1.) Quels outils permettent de définir et exécuter des applications multi-conteneurs? [4][5]
 
 ## 7.2. Références
 
 1. [cisco.com](https://www.cisco.com/c/fr_fr/solutions/cloud/what-is-cloud-computing.html#~les-services-de-cloud-computing), consulté le 7 mars 2023
 2. [azure.microsoft.com](https://azure.microsoft.com/fr-fr/resources/cloud-computing-dictionary/what-is-cloud-computing/), consulté le 7 mars 2023
 3. [datacenters.com](https://www.datacenters.com/news/what-is-the-difference-between-vps-and-cloud-iaas), consulté le 7 mars 2023, publié le 3 avril 2015
+4. [docs.docker.com](https://docs.docker.com/get-started/orchestration/), consulté le 7 mars 2023, dernier màj le 31 janvier 2023
+5. [geekflare.com](https://geekflare.com/fr/container-orchestration-software/), consulté le 7 mars 2023
 
 ***
 > Analyse rédigée par GROTARD Amaury.
