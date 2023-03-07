@@ -44,7 +44,7 @@ Pour satisfaire à l'utilisation de conteneurs, il faut apporter une réflexion 
 
 ## 7.1. Bing AI
 
-Une intelligence artificielle _(Bing AI)_ a été utilisée afin de simplifier les recherches. Cette intelligence artificielle utilise le moteur de recherche _Bing_ afin d'effectuer ses recherches. Chaque demande est accompagnée des sources d'où elle provient. J'ai pris le soin de vérifier si les sources qu'elle utilise sont fiables et utiles à cette analyse.
+Une intelligence artificielle _(Bing AI)_ a été utilisée afin de simplifier les recherches. Cette intelligence artificielle utilise le moteur de recherche _Bing_ afin d'effectuer ses recherches. Chaque demande est accompagnée des sources d'où elle provient. J'ai pris le soin de vérifier si les sources qu'elle utilise sont fiables et utiles à cette analyse. Je ne me suis pas basé sur ce que l'intelligence artificielle me disait mais plutôt sur les sources qu'elle me fournissait. En faire usage me permet d'être mieux compris et de plus vite rassembler les informations utiles.
 
 Des exemples de prompts utilisés sont:
 * Quels sont les services de cloud computing qui existent? [1][2]
