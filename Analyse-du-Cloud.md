@@ -24,8 +24,11 @@ D'autres demandes optionnelles et connexes au temps disponible ont été mention
 ## 4.1. Orchestration des conteneurs
 
 ## 4.2. Services cloud
-Pour satisfaire à l'utilisation de conteneurs, il faut apporter une réflexion quant au service cloud qui sera utilisée. Plusieurs alternatives sont disponibles, telles que:
-* 
+Pour satisfaire à l'utilisation de conteneurs, il faut apporter une réflexion quant au service cloud qui sera utilisée. Nous pouvons en distinguer trois principales:
+* le **Platform as a Service**: ce service consiste à mettre à disposition du développeur un environnement à la demande. Le développeur ne doit pas gérer l'infrastructure de serveurs, de réseau, de stockage et de base de données. [1][2]
+* l'**Infrastucture as a Service**: ce service consiste à louer une infrastructure chez un hébergeur cloud. L'entreprise a ensuite le contrôle sur l'hyperviseur et peut plus aisément répartir les charges de travail par rapport à ses besoins. [1][2]
+   * le **VPS**: on peut distinguer le VPS comme faisant partie de l'IaaS. Il s'agit d'une machine virtuelle qui fonctionne sous un hyperviseur. L'entreprise n'a donc pas le contrôle sur le réseau, l'hyperviseur ou le stockage
+* le **Software as a Service**: avec ce service, c'est l'hébergeur cloud qui gère les applications et et l'infrastructure utilisée. [1][2]  
 
 # 5. Choix des solutions d'hébergement
 
@@ -35,6 +38,17 @@ Pour satisfaire à l'utilisation de conteneurs, il faut apporter une réflexion 
 
 # 7. Bibliographie
 
+## 7.1. Bing AI
+
+Une intelligence artificielle _(Bing AI)_ a été utilisée afin de simplifier les recherches. Cette intelligence artificielle utilise le moteur de recherche _Bing_ afin d'effectuer ses recherches. Chaque demande est accompagnée des sources d'où elle provient. J'ai pris le soin de vérifier si les sources qu'elle utilise sont fiables et utiles à cette analyse.
+
+Des exemples de prompts utilisés sont:
+* Quels sont les services de cloud computing qui existent? Le VPS en fait-il partie? [1][2]
+
+## 7.2. Références
+[1] https://www.cisco.com/c/fr_fr/solutions/cloud/what-is-cloud-computing.html#~les-services-de-cloud-computing, consulté le 7 mars 2023
+[2] https://azure.microsoft.com/fr-fr/resources/cloud-computing-dictionary/what-is-cloud-computing/, consulté le 7 mars 2023
+[3] https://www.datacenters.com/news/what-is-the-difference-between-vps-and-cloud-iaas, consulté le 7 mars 2023, publié le 3 avril 2015
 
 ***
 > Analyse rédigée par GROTARD Amaury.
