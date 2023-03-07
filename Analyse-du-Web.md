@@ -51,7 +51,7 @@ Il existe plusieurs serveur web  open source :
 <table>
     
         <tr>
-            <td></td>
+            
             <td>https </td>
             <td>Virtual hosing</td>
             <td>IPv6 </td>
