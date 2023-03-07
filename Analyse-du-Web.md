@@ -1,17 +1,23 @@
 # 1. Identification des fonctionnalités depuis le CdC 
-L’entreprise dispose 3 sites web :
+L’entreprise dispose 3 sites web 
+<br>
     1)Un portail Web public présentant les produits de l’entreprise accessible via l’URL :  [www.woodytoys.be](http://www.woodytoys.be/) 
+<br>
     2)Un site de vente en ligne réservé aux revendeurs accessible via l’adresse         b2b.woodytoys.be  
+<br>
     3)Un site de gestion interne (ERP)
 
 Le site vitrine([www.woodytoys.be](http://www.woodytoys.be/)) est un site statique en HTML/CSS, les deux autres sites ( b2b et l’intranet) sont des sites dynamiques en PHP/MySQL et ils sont alimentés par une base de données commune.
 
 # 2.Identification des besoins techniques
 Pour répondre aux besoins identifiés plus haut, il faudra mettre en place les éléments techniques suivants : 
+<br>
  -Un serveur web qui contiendra les pages web
+<br>
  -Une base de données
+<br>
  -Location d’un nom de domaine auprès d’un « registar »
-
+<br>
 # 3. Choix d'architecture
 ## 3.1.  Schéma d'architecture de la solution
 On a deux possibilités : soit mettre les 3 sites dans un même serveur soit les mettre dans des serveurs différents.
