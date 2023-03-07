@@ -26,11 +26,11 @@ Pour notre cas le deuxième choix est le plus approprié car l’ERP ne doit pas
 
 # 4. Sélection du logiciel serveur web
 ## 4.1. Identification des critères de sélection 
-	On aura besoin d’un serveur web sécurisé pour garantir aux maximum la confidentialité et les données de l’entreprise et de ces clients.
-	Il faut un serveur open source puisque woodyToys s’intéresse aux aspects développement durable.
-	L'infrastructure devant être déployée sur containers, le logiciel devra être compatible avec un système Linux.  
-	Le serveur doit disposer de performances acceptées pour assurer une bonne gestion du trafic et un temps de réponse le plus court possible
-	Le serveur web doit être compatible avec PHP et MySQL vu que nos sites dynamiques utilisent ces deux derniers.
+        -On aura besoin d’un serveur web sécurisé pour garantir aux maximum la confidentialité et les données de l’entreprise et de ces clients.
+        -Il faut un serveur open source puisque woodyToys s’intéresse aux aspects développement durable.
+        -L'infrastructure devant être déployée sur containers, le logiciel devra être compatible avec un système Linux.  
+        -Le serveur doit disposer de performances acceptées pour assurer une bonne gestion du trafic et un temps de réponse le plus court possible
+        -Le serveur web doit être compatible avec PHP et MySQL vu que nos sites dynamiques utilisent ces deux derniers.
 
 ## 4.2. Identification de candidats
 Il existe plusieurs serveur web  open source :
@@ -51,7 +51,7 @@ Il existe plusieurs serveur web  open source :
 <table>
     
         <tr>
-            <td>"            "</td>
+            <td></td>
             <td>https </td>
             <td>Virtual hosing</td>
             <td>IPv6 </td>
