@@ -34,6 +34,7 @@ Pour notre cas le deuxième choix est le plus approprié car l’ERP ne doit pas
 
 ## 4.2. Identification de candidats
 Il existe plusieurs serveur web  open source :
+<br>
 •	Apache HTTP Server - l'un des serveurs web open source les plus populaires et largement utilisés dans le monde. Il est maintenu par la fondation Apache et est compatible avec une variété de systèmes d'exploitation, y compris Linux, UNIX, Windows et macOS
 <br>
 •	Nginx - un serveur web open source léger, rapide et performant. Il est couramment utilisé pour les sites web à forte demande et est compatible avec les principaux systèmes d'exploitation.
@@ -51,7 +52,7 @@ Il existe plusieurs serveur web  open source :
 <table>
     
         <tr>
-            
+            <td>         </td>
             <td>https </td>
             <td>Virtual hosing</td>
             <td>IPv6 </td>
