@@ -47,7 +47,7 @@ Pour satisfaire à l'utilisation de conteneurs, il faut apporter une réflexion 
 Une intelligence artificielle _(Bing AI)_ a été utilisée afin de simplifier les recherches. Cette intelligence artificielle utilise le moteur de recherche _Bing_ afin d'effectuer ses recherches. Chaque demande est accompagnée des sources d'où elle provient. J'ai pris le soin de vérifier si les sources qu'elle utilise sont fiables et utiles à cette analyse.
 
 Des exemples de prompts utilisés sont:
-* Quels sont les services de cloud computing qui existent? Le VPS en fait-il partie? [1][2]
+* Quels sont les services de cloud computing qui existent? [1][2]
 * Le VPS fait-il partie de l'IaaS? [3]
 
 ## 7.2. Références
