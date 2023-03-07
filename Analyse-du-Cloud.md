@@ -57,7 +57,7 @@ Nous cherchons donc un hébergeur cloud de VPS. Plusieurs options s'offrent à n
 * AWS;
 * Microsoft Azure;
 * Google Cloud;
-* Something.Host;
+* Something.Host.
 
 Nous choisirons le dernier, **Something.Host**, pour plusieurs raisons:
 * son coût: les VPS sont très peu onéreux et les coûts sont adaptés à nos besoins; [6]
