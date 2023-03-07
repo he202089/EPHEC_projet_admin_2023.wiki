@@ -31,8 +31,11 @@ D'autres demandes optionnelles et connexes au temps disponible ont été mention
 Pour satisfaire à l'utilisation de conteneurs, il faut apporter une réflexion quant au service cloud qui sera utilisée. Nous pouvons en distinguer trois principales:
 * le **Platform as a Service**: ce service consiste à mettre à disposition du développeur un environnement à la demande. Le développeur ne doit pas gérer l'infrastructure de serveurs, de réseau, de stockage et de base de données; [1][2]
 * l'**Infrastucture as a Service**: ce service consiste à louer une infrastructure chez un hébergeur cloud. L'entreprise a ensuite le contrôle sur l'hyperviseur et peut plus aisément répartir les charges de travail par rapport à ses besoins; [1][2]
-   * le **VPS**: on peut distinguer le VPS comme faisant partie de l'IaaS. Il s'agit d'une machine virtuelle qui fonctionne sous un hyperviseur. L'entreprise n'a donc pas le contrôle sur le réseau, l'hyperviseur ou le stockage.
-* le **Software as a Service**: avec ce service, c'est l'hébergeur cloud qui gère les applications et et l'infrastructure utilisée. [1][2]  
+   * le **VPS**: on peut distinguer le VPS comme faisant partie de l'IaaS. Il s'agit d'une machine virtuelle qui fonctionne sous un hyperviseur. L'entreprise n'a donc pas le contrôle sur le réseau, l'hyperviseur ou le stockage. Elle a cependant un contrôle total sur la machine virtuelle. [3]
+* le **Software as a Service**: avec ce service, c'est l'hébergeur cloud qui gère les applications et et l'infrastructure utilisée. [1][2]
+
+## 4.2.1. Choix du service cloud
+Le SaaS n'est pas un choix pertinent. L'hébergeur cloud gère tout, ce qui ne nous est pas pratique pour mettre en place les conteneurs. Le PaaS quant à lui peut être un choix intéressant, mais nous préfèrerons un autre type. L'IaaS est le meilleur des trois services pour notre utilisation, cependant il implique un budget élevé ainsi qu'un gâchis de ressources. Il n'est pas nécessaire d'avoir un serveur complet dans ce cas. **C'est pourquoi on va préférer un VPS**, sorte de IaaS, qui est moins flexible mais plus léger. L'utilisation d'un VPS permet de ne louer que ce que l'on a besoin sans aller dans le superflu, ce qui est une bonne solution pour contribuer à consommer le moins de ressources possibles.
 
 # 5. Choix des solutions d'hébergement
 
