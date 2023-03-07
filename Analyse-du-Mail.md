@@ -1,7 +1,7 @@
 
 # _**Analyse service Mail**_ : 
 
-Identification des fonctionnalités depuis le CdC 
+#  Identification des fonctionnalités depuis le CdC
 
 Le client Woodytoys a besoin d’un serveur mail. Les employées sont susceptibles d’utiliser leur mail professionnel en déplacement. Donc pour répondre à ses besoins nous aurons besoin d’ouvrir les ports. Il faut une redirection de l’adresse mail contact (alias) vers le mail du secrétariat ou de la secrétaire. Il faut une redirection de B2B vers les mails des différents commerciaux disponible dans la boite.
 
