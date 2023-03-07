@@ -8,9 +8,9 @@ Le site vitrine([www.woodytoys.be](http://www.woodytoys.be/)) est un site statiq
 
 # 2.Identification des besoins techniques
 Pour répondre aux besoins identifiés plus haut, il faudra mettre en place les éléments techniques suivants : 
-	Un serveur web qui contiendra les pages web
-	Une base de données
-	Location d’un nom de domaine auprès d’un « registar »
+ -Un serveur web qui contiendra les pages web
+ -Une base de données
+ -Location d’un nom de domaine auprès d’un « registar »
 
 # 3. Choix d'architecture
 ## 3.1.  Schéma d'architecture de la solution
@@ -35,17 +35,23 @@ Pour notre cas le deuxième choix est le plus approprié car l’ERP ne doit pas
 ## 4.2. Identification de candidats
 Il existe plusieurs serveur web  open source :
 •	Apache HTTP Server - l'un des serveurs web open source les plus populaires et largement utilisés dans le monde. Il est maintenu par la fondation Apache et est compatible avec une variété de systèmes d'exploitation, y compris Linux, UNIX, Windows et macOS
+<br>
 •	Nginx - un serveur web open source léger, rapide et performant. Il est couramment utilisé pour les sites web à forte demande et est compatible avec les principaux systèmes d'exploitation.
+<br>
 •	Lighttpd - un serveur web open source rapide, léger et performant, adapté aux sites web à forte demande. Il est compatible avec une variété de systèmes d'exploitation, y compris Linux, UNIX, macOS et Windows.
+<br>
 •	Caddy - un serveur web open source facile à utiliser et flexible, offrant une configuration automatique et une sécurité avancée. Il est compatible avec une variété de systèmes d'exploitation, y compris Linux, UNIX, macOS et Windows.
+<br>
 •	Cherokee - un serveur web open source rapide, léger et facile à configurer. Il est compatible avec une variété de systèmes d'exploitation, y compris Linux, UNIX, macOS et Windows.
+<br>
 •	Tomcat - un serveur web open source pour Java qui est rapide et facile à utiliser. Il est compatible avec une variété de systèmes d'exploitation, y compris Linux, UNIX, macOS et Windows.
+
 ## 4.3. Comparatif des logiciels serveurs web
 [1]
 <table>
     
         <tr>
-            <td>            </td>
+            <td>"            "</td>
             <td>https </td>
             <td>Virtual hosing</td>
             <td>IPv6 </td>
@@ -53,7 +59,7 @@ Il existe plusieurs serveur web  open source :
             <td>QUIC </td>
             <td>HTTP3 </td>
         </tr>
-<tr>
+        <tr>
             <td>Appache </td>
             <td>oui </td>
             <td>oui</td>
@@ -132,9 +138,13 @@ En effet, Nginx est conçu pour être facilement extensible grâce à ses module
 
 # 6. Bibliographie
 [1] : https://en.wikipedia.org/wiki/Comparison_of_web_server_software
+<br>
 [2] :chatGPT ( prompt : quel est le serveur web open source le plus compatible avec PHP ?)
+<br>
 [3] : chatGPT ( prompt :qui est le plus compatible avec un environnement docker apache HTTP Server ou nginx?)
+<br>
 [4] : chatGPT ( prompt :quel serveur web est plus adapté à un site web dynamique Apache ou nginx?)
+<br>
 [5] : chatGPT ( prompt :quel serveur web est plus adapté à un site web statique avec HTML/CSS Apache ou nginx?)
 
 
