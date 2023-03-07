@@ -142,9 +142,15 @@ En effet, Nginx est conçu pour être facilement extensible grâce à ses module
 -"Les deux serveurs web open source, Apache et Nginx, sont bien adaptés pour héberger des sites web statiques avec HTML/CSS. Cependant, Nginx est souvent considéré comme une option plus appropriée pour les sites web statiques en raison de sa conception légère et de sa capacité à gérer de grandes quantités de trafic."[5]
 
 # 5.Conclusion
--C’est difficile de choisir entre Apache et Nginx mais on peut utiliser Nginx dans notre projet puisqu’il est plus adapté pour être utilisé dans un environnement Docker et comme serveur pour les sites statiques et de plus en plus populaire pour les sites dynamiques.
--Indications de configuration
+-C’est difficile de choisir entre Apache et Nginx mais on peut utiliser Nginx dans notre projet puisqu’il est plus adapté pour être utilisé dans un environnement Docker et comme serveur pour les sites statiques et de plus en plus populaire pour les sites dynamiques.En plus Nginx consomme moins de ressources ce qui est bien pour le développement durable
+<br>
+
+-Indications de configuration:
+<br>
+
   Base de données: créer les tables,les autorisations,la sécurité,sauvegarde et restauration
+<br>
+
   Serveur web: la sécurité,gestion des fichiers et leurs autorisations,redirection 
 
 
