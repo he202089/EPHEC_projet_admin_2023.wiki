@@ -50,9 +50,9 @@ Il existe plusieurs serveur web  open source :
 ## 4.3. Comparatif des logiciels serveurs web
 [1]
 <table>
-    
+    <thead>
         <tr>
-            <td>         </td>
+            <td></td>
             <td>https </td>
             <td>Virtual hosing</td>
             <td>IPv6 </td>
@@ -60,6 +60,7 @@ Il existe plusieurs serveur web  open source :
             <td>QUIC </td>
             <td>HTTP3 </td>
         </tr>
+     </thead>
         <tr>
             <td>Appache </td>
             <td>oui </td>
