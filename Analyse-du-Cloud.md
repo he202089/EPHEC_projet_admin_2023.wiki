@@ -90,11 +90,11 @@ Des exemples de prompts utilisés sont:
 ## 7.2. Références
 
 [1] Cisco, [Qu'est ce que le cloud computing ?](https://www.cisco.com/c/fr_fr/solutions/cloud/what-is-cloud-computing.html), consulté le 7 mars 2023
-[2] Microsoft Azure, [Qu’est-ce que le cloud computing ?](https://azure.microsoft.com/fr-fr/resources/cloud-computing-dictionary/what-is-cloud-computing/), consulté le 7 mars 2023
-[3] Datacenters.com, [What Is The Difference Between VPS And Cloud IaaS?](https://www.datacenters.com/news/what-is-the-difference-between-vps-and-cloud-iaas), publié le 3 avril 2015, consulté le 7 mars 2023
-[4] IAN BUCHANAN, Atlassian, [What is containers as a service?](https://www.atlassian.com/microservices/cloud-computing/containers-as-a-service), consulté le 13 mars 2023
-[5] SomethingHost, [Intel Xeon Gold VPS Hosting](https://something.host/en/products/vps/intel), consulté le 7 mars 2023
-[6] Hetzner, [Environmental protection](https://www.hetzner.com/unternehmen/umweltschutz/), consulté le 7 mars 2023
+<br>[2] Microsoft Azure, [Qu’est-ce que le cloud computing ?](https://azure.microsoft.com/fr-fr/resources/cloud-computing-dictionary/what-is-cloud-computing/), consulté le 7 mars 2023
+<br>[3] Datacenters.com, [What Is The Difference Between VPS And Cloud IaaS?](https://www.datacenters.com/news/what-is-the-difference-between-vps-and-cloud-iaas), publié le 3 avril 2015, consulté le 7 mars 2023
+<br>[4] IAN BUCHANAN, Atlassian, [What is containers as a service?](https://www.atlassian.com/microservices/cloud-computing/containers-as-a-service), consulté le 13 mars 2023
+<br>[5] SomethingHost, [Intel Xeon Gold VPS Hosting](https://something.host/en/products/vps/intel), consulté le 7 mars 2023
+<br>[6] Hetzner, [Environmental protection](https://www.hetzner.com/unternehmen/umweltschutz/), consulté le 7 mars 2023
 
 ***
 > Analyse rédigée par GROTARD Amaury.
