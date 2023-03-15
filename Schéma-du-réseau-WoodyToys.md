@@ -22,14 +22,14 @@ Les services qui s'y trouvent:
 * VPN: le service qui permet d'accéder au réseau interne depuis l'externe d'une façon sécurisée.
 
 ### Secured DMZ
-Cette zone permet d'ajouter une couche de protection supplémentaire à la base de données en lui rajoutant un pare-feu.
+Cette zone permet d'ajouter une couche de protection supplémentaire à la base de données en lui rajoutant un pare-feu. Les sites web doivent pouvoir y récupérer des données.
 Le service qui s'y trouve:
 * Base de données.
 
 ### Trusted Zone
 Zone des services internes de l'entreprise.
 Les services qui s'y trouvent:
-* Résolveur et SOA internes:
+* Résolveur et SOA internes;
 * ERP: le site de logiciels de l'entreprise.
 
 ### Postes utilisateurs internes
