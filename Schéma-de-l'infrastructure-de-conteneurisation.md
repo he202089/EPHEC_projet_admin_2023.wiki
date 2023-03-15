@@ -1,4 +1,3 @@
-# 1. Aperçu du schéma
 [Voir le schéma](#)
 
 # Explications
