@@ -13,6 +13,7 @@ Il s'agit du réseau d'un client externe à l'entreprise, qui viendrait visiter 
 Il s'agit du réseau de l'entreprise Woodytoys. Le réseau possède deux pare-feu. L'un sert à contrôler l'accès à la DMZ, et l'autre sert à contrôler l'accès au réseau interne de l'entreprise.
 
 ### DMZ
+Ces services sont accessibles par l'extérieur. On évite d'y mettre des services trop sensibles tels que la base de données ou les services internes.
 Les services qui s'y trouvent:
 * SOA public;
 * Web externe (www);
@@ -26,12 +27,14 @@ Le service qui s'y trouve:
 * Base de données.
 
 ### Trusted Zone
+Zone des services internes de l'entreprise.
 Les services qui s'y trouvent:
 * Résolveur et SOA internes:
 * ERP: le site de logiciels de l'entreprise.
 
 ### Postes utilisateurs internes
 Chaque sous-réseau d'utilisateurs possède 254 addresses IPv4 utilisables pour les postes.
+Ces utilisateurs peuvent accéder à tous les services internes et externes par le biais du VPN.
 
 On a plusieurs sous-réseaux d'utilisateurs:
 * Direction;
