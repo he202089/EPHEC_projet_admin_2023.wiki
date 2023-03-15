@@ -14,19 +14,29 @@ Il s'agit du réseau de l'entreprise Woodytoys. Le réseau possède deux pare-fe
 
 ### DMZ 1
 Les services qui s'y trouvent:
-* SOA public:
-* Web externe (www):
-* Web externe (b2b):
-* Mail:
-* VPN: 
+* SOA public;
+* Web externe (www);
+* Web externe (b2b);
+* Mail: le serveur mail qui permet de recevoir et d'envoyer des e-mails;
+* VPN: le service qui permet d'accéder au réseau interne depuis l'externe d'une façon sécurisée.
 
 ### DMZ 2
+Cette zone permet d'ajouter une couche de protection supplémentaire à la base de données en lui rajoutant un pare-feu.
 Le service qui s'y trouve:
-* Base de données:
+* Base de données.
 
 ### Trusted Zone
 Les services qui s'y trouvent:
 * Résolveur et SOA internes:
-* ERP:
+* ERP: le site de logiciels de l'entreprise.
 
 ### Postes utilisateurs internes
+Chaque sous-réseau d'utilisateurs possède 254 addresses IPv4 utilisables pour les postes.
+
+On a plusieurs sous-réseaux d'utilisateurs:
+* Direction;
+* Commerciaux;
+* Comptabilité;
+* Hangar;
+* Secrétariat;
+* Atelier.
