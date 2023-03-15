@@ -1,6 +1,6 @@
 [Voir le schéma](https://www.figma.com/file/5NzUH53hKMH9nVsapqJU05/sch%C3%A9ma-admin?node-id=0%3A1&t=m2553Sfk4TKpz26m-1)
 
-![image](https://user-images.githubusercontent.com/32741920/225355320-9efdfa9e-f424-4783-8b65-a685ab7c2218.png)
+![image](https://user-images.githubusercontent.com/32741920/225356804-6695f7f9-5104-4ab7-a08d-2849d8e6fd77.png)
 
 # Explications
 
