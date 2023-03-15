@@ -72,7 +72,6 @@ Il existe plusieurs serveur web  open source :
             <td>QUIC </td>
             <td>HTTP3 </td>
             <td>PHP </td>
-             
         </tr>
      </thead>
         <tr>
@@ -135,7 +134,6 @@ Il existe plusieurs serveur web  open source :
             <td>/ </td>
             <td>oui </td>
         </tr>
-   
 </table>
 
 /=Ce n'est pas connu  
