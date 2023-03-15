@@ -71,6 +71,8 @@ Il existe plusieurs serveur web  open source :
             <td>HTTP2 </td>
             <td>QUIC </td>
             <td>HTTP3 </td>
+            <td>PHP </td>
+             
         </tr>
      </thead>
         <tr>
@@ -81,6 +83,7 @@ Il existe plusieurs serveur web  open source :
             <td>oui </td>
             <td>non </td>
             <td>non </td>
+            <td>oui </td>
         </tr>
         <tr>
             <td>Nginx </td>
@@ -89,6 +92,7 @@ Il existe plusieurs serveur web  open source :
             <td>oui </td>
             <td>oui </td>
             <td>non </td>
+            <td>oui </td>
             <td>oui </td>
         </tr>
         <tr>
@@ -99,6 +103,7 @@ Il existe plusieurs serveur web  open source :
             <td>oui </td>
             <td>non </td>
             <td>non </td>
+            <td>oui </td>
         </tr>
         <tr>
             <td>Caddy </td>
@@ -107,6 +112,7 @@ Il existe plusieurs serveur web  open source :
             <td>oui </td>
             <td>oui </td>
             <td>oui </td>
+            <td>oui </td> 
             <td>oui </td>
         </tr>
         <tr>
@@ -117,6 +123,7 @@ Il existe plusieurs serveur web  open source :
             <td>/ </td>
             <td>/ </td>
             <td>/ </td>
+            <td>oui </td>
         </tr>
         <tr>
             <td> Tomcat  </td>
@@ -126,6 +133,7 @@ Il existe plusieurs serveur web  open source :
             <td>oui </td>
             <td>/ </td>
             <td>/ </td>
+            <td>oui </td>
         </tr>
    
 </table>
