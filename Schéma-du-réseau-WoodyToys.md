@@ -17,7 +17,7 @@ Les services qui s'y trouvent:
 * SOA public;
 * Web externe (www);
 * Web externe (b2b);
-* Mail: le serveur mail qui permet de recevoir (POP3) et d'envoyer des e-mails (SMTP);
+* Mail: le serveur mail qui permet de recevoir (IMAP) et d'envoyer des e-mails (SMTP). Nous utilisons IMAP pour pouvoir garder en stockage les e-mails, certains pouvant être très importants (comptabilité, commerciaux);
 * VPN: le service qui permet d'accéder au réseau interne depuis l'externe d'une façon sécurisée.
 
 ### Secured DMZ
