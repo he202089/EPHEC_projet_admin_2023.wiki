@@ -96,7 +96,23 @@ les ports utilisés sont 965 et 465
 
 
 
-# X. Bibliographie
+# X. Bibliographie.
+
+Contributeurs aux projets Wikimedia. (2023a, janvier 23). Microsoft Outlook. https://fr.wikipedia.org/wiki/Microsoft_Outlook  
+Contributeurs aux projets Wikimedia. (2023b, mars 15). Mozilla Thunderbird. https://fr.wikipedia.org/wiki/Mozilla_Thunderbird.  
+Crépieux, J. (2023, 8 mars). Outlook Thunderbird comparison of the 2 email clients. Unipile. https://unipile.com/fr/outlook-thunderbird-comparatif/.  
+Dovecot manual — Dovecot documentation. (s. d.). https://doc.dovecot.org/.  
+G. (2022, 17 octobre). Thunderbird vs Outlook : Complete Comparison. Outlook Transfert. https://www.outlooktransfer.com/fr/thunderbird-vs-outlook-complete-comparison/#:~:text=Alors%20que%20Thunderbird%20est%20simple,que%20ce%20soit%20d'autre.  
+H, M. (2023, 19 février). 14 Best Linux Mail Servers in 2023 (Free + Open Source). https://cloudzy.com/best-linux-mail-servers/
+Mail Server Software | Axigen. (s. d.). https://www.axigen.com/.  
+Postfix Documentation. (s. d.). https://www.postfix.org/documentation.html.  
+Pricing | Axigen. (s. d.). https://www.axigen.com/buy/.    
+Raphaël Andrieu. (s. d.). Mise en place d’un serveur de messagerie sous PostFix. andri.fr. https://andri.fr/wp-content/uploads/2020/01/PostFix.pdf.   
+SurgeMail. (2022, 2 février). Mail Server Software - SurgeMail. https://surgemail.com/.  
+Wikipedia contributors. (2023, 19 janvier). Comparison of mail servers. Wikipedia. https://en.wikipedia.org/wiki/Comparison_of_mail_servers.   
+ 
+
+
 
 
 ***
