@@ -119,6 +119,7 @@ Il existe plusieurs serveur web  open source :
             <td>28/02/22 </td>
 
         </tr>
+
         <tr>
             <td>Cherokee  </td>
             <td>oui </td>
@@ -129,6 +130,7 @@ Il existe plusieurs serveur web  open source :
             <td>/ </td>
             <td>oui </td>
             <td>10/10/21</td>
+
         </tr>
         <tr>
             <td> Tomcat </td>
@@ -142,6 +144,7 @@ Il existe plusieurs serveur web  open source :
             <td>24/02/23</td>
         </tr>
 </table>
+
 <br>
 /=Ce n'est pas connu  
 
@@ -158,45 +161,76 @@ En effet, Nginx est conçu pour être facilement extensible grâce à ses module
 <br>
 1) Un petit fichier statique
 ![image](https://user-images.githubusercontent.com/114408499/225532919-a03dd2f2-edd6-468e-99f7-a7ac1598d5d6.png)
+
 <br>
 ![image](https://user-images.githubusercontent.com/114408499/225533055-085a3040-ec9b-4a40-a1f8-9a5e0eb38576.png)
+
 <br>
+
 =>C'est presque la même chose(nginx est  mieux)
+
 <br>
 2)Un  2ème fichier statique  plus volumineux que le premier
+
 <br>
+
 ![image](https://user-images.githubusercontent.com/114408499/225533919-5d1001ff-4fe7-49c2-98bf-b2ca27bd5dce.png)
+
 <br>
+
 ![image](https://user-images.githubusercontent.com/114408499/225534033-fa07d2a5-2a68-4494-b7ee-dee045488340.png)
+
 <br>
+
 =>Nginx est mieux dans ce test
+
 <br>
+
 3)un fichier PHP
+
 <br>
+
 ![image](https://user-images.githubusercontent.com/114408499/225534820-0f1b6ff0-52ab-47b6-9c1f-13942953afb4.png)
+
 <br>
+
 ![image](https://user-images.githubusercontent.com/114408499/225535048-ffe2c7ec-2dc1-4354-b48c-978665e29e59.png)
+
 <br>
+
 =>C'est presque la même chose(nginx est mieux)
+
 <br>
+
 4)un fichier WordPress
+
 <br>
+
 ![image](https://user-images.githubusercontent.com/114408499/225535672-eff84e7c-9f85-4046-b6d3-fbd412cccc18.png)
+
 <br>
+
 ![image](https://user-images.githubusercontent.com/114408499/225535780-e8baf609-9df4-4048-ba99-d79d47b4831e.png)
+
 <br>
+
 =>Nginx est mieux dans ce test
+
 <br>
+
 # 5.Indications de configuration:
+
 <br>
 
   -Base de données: créer les tables,les autorisations,la sécurité,sauvegarde et restauration,connexion à la base de données
 <br>
 
   -Serveur web: la sécurité,gestion des fichiers et leurs autorisations,redirection,restriction d'accès
+
 <br>
 # 6.Conclusion
--C’est difficile de choisir entre Apache et Nginx mais on peut utiliser Nginx dans notre projet puisqu’il est plus adapté pour être utilisé dans un environnement Docker et comme serveur pour les sites statiques et de plus en plus populaire pour les sites dynamiques.En plus Nginx consomme moins de ressources ce qui est bien pour le développement durable
+-C’est difficile de choisir entre Apache et Nginx mais on peut utiliser Nginx dans notre projet puisqu’il est plus adapté pour être utilisé dans un environnement Docker et comme serveur pour les sites statiques et de plus en plus populaire pour les sites dynamiques.En plus Nginx consomme moins de ressources ce qui est bien pour le développement durable.
+
 <br>
 
  
