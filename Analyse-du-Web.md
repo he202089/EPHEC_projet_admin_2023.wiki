@@ -238,7 +238,7 @@ En effet, Nginx est conçu pour être facilement extensible grâce à ses module
 
 
 
-# 6. Bibliographie
+# 7. Bibliographie
 Remarque: chatGPT  peut permettre de trouver des pistes pour les réflexions et c'était juste un point de départ.
 <br>
 [1] : Wikipedia, https://en.wikipedia.org/wiki/Comparison_of_web_server_software, consulté le 07/03/23
