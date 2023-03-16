@@ -117,9 +117,7 @@ Il existe plusieurs serveur web  open source :
             <td>oui </td> 
             <td>oui </td>
             <td>28/02/22 </td>
-
         </tr>
-
         <tr>
             <td>Cherokee  </td>
             <td>oui </td>
@@ -130,7 +128,6 @@ Il existe plusieurs serveur web  open source :
             <td>/ </td>
             <td>oui </td>
             <td>10/10/21</td>
-
         </tr>
         <tr>
             <td> Tomcat </td>
@@ -144,7 +141,6 @@ Il existe plusieurs serveur web  open source :
             <td>24/02/23</td>
         </tr>
 </table>
-
 <br>
 /=Ce n'est pas connu  
 
