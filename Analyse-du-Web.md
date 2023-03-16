@@ -27,7 +27,7 @@ Pour notre cas le deuxième choix est le plus approprié car l’ERP ne doit pas
 <details>
 <summary>Schéma d'architecture</summary>
 <br>
-<img src="https://user-images.githubusercontent.com/114408499/223381021-a8de439a-3419-436d-a4f6-6377738af091.png">
+<img src="https://user-images.githubusercontent.com/32741920/225356804-6695f7f9-5104-4ab7-a08d-2849d8e6fd77.png">
 </details>
 
 # 4. Sélection du logiciel serveur web
