@@ -128,10 +128,10 @@ Il existe plusieurs serveur web  open source :
             <td>/ </td>
             <td>/ </td>
             <td>oui </td>
-            <td>10/10/21 </td>
+            <td>10/10/21</td>
         </tr>
         <tr>
-            <td> Tomcat  </td>
+            <td> Tomcat </td>
             <td>oui </td>
             <td>oui</td>
             <td>oui </td>
@@ -139,10 +139,10 @@ Il existe plusieurs serveur web  open source :
             <td>/ </td>
             <td>/ </td>
             <td>oui </td>
-            <td>24/02/23 </td>
+            <td>24/02/23</td>
         </tr>
 </table>
-
+<br>
 /=Ce n'est pas connu  
 
 -"Le serveur web open source le plus compatible avec PHP est Apache HTTP Server. Apache est un serveur web populaire et stable, qui a une longue histoire de prise en charge de PHP. Il est compatible avec toutes les versions de PHP et offre une grande flexibilité et une grande personnalisation grâce à des modules tiers."[2]
@@ -155,22 +155,38 @@ En effet, Nginx est conçu pour être facilement extensible grâce à ses module
 -"Les deux serveurs web open source, Apache et Nginx, sont bien adaptés pour héberger des sites web statiques avec HTML/CSS. Cependant, Nginx est souvent considéré comme une option plus appropriée pour les sites web statiques en raison de sa conception légère et de sa capacité à gérer de grandes quantités de trafic."[5]
 
 [6]La chaîne Youtube de CyberPanel a fait une comaraison entre Apache et Nginx avec 4 scénarios de test en utilisant le protocole HTTPS:
+<br>
 1) Un petit fichier statique
 ![image](https://user-images.githubusercontent.com/114408499/225532919-a03dd2f2-edd6-468e-99f7-a7ac1598d5d6.png)
+<br>
 ![image](https://user-images.githubusercontent.com/114408499/225533055-085a3040-ec9b-4a40-a1f8-9a5e0eb38576.png)
-=>C'est presque la même chose(nginx mieux)
+<br>
+=>C'est presque la même chose(nginx est  mieux)
+<br>
 2)Un  2ème fichier statique  plus volumineux que le premier
+<br>
 ![image](https://user-images.githubusercontent.com/114408499/225533919-5d1001ff-4fe7-49c2-98bf-b2ca27bd5dce.png)
+<br>
 ![image](https://user-images.githubusercontent.com/114408499/225534033-fa07d2a5-2a68-4494-b7ee-dee045488340.png)
+<br>
 =>Nginx est mieux dans ce test
+<br>
 3)un fichier PHP
+<br>
 ![image](https://user-images.githubusercontent.com/114408499/225534820-0f1b6ff0-52ab-47b6-9c1f-13942953afb4.png)
+<br>
 ![image](https://user-images.githubusercontent.com/114408499/225535048-ffe2c7ec-2dc1-4354-b48c-978665e29e59.png)
-=>C'est presque la même chose(nginx mieux)
+<br>
+=>C'est presque la même chose(nginx est mieux)
+<br>
 4)un fichier WordPress
+<br>
 ![image](https://user-images.githubusercontent.com/114408499/225535672-eff84e7c-9f85-4046-b6d3-fbd412cccc18.png)
+<br>
 ![image](https://user-images.githubusercontent.com/114408499/225535780-e8baf609-9df4-4048-ba99-d79d47b4831e.png)
+<br>
 =>Nginx est mieux dans ce test
+<br>
 # 5.Indications de configuration:
 <br>
 
