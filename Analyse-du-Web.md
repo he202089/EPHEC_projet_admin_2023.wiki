@@ -156,8 +156,13 @@ En effet, Nginx est conçu pour être facilement extensible grâce à ses module
 [6]La chaîne Youtube de CyberPanel a fait une comaraison entre Apache et Nginx avec 4 scénarios de test en utilisant le protocole HTTPS:
 <br>
 1) Un petit fichier statique
-![image](https://user-images.githubusercontent.com/114408499/225532919-a03dd2f2-edd6-468e-99f7-a7ac1598d5d6.png)
+
 <br>
+
+![image](https://user-images.githubusercontent.com/114408499/225532919-a03dd2f2-edd6-468e-99f7-a7ac1598d5d6.png)
+
+<br>
+
 ![image](https://user-images.githubusercontent.com/114408499/225533055-085a3040-ec9b-4a40-a1f8-9a5e0eb38576.png)
 
 <br>
