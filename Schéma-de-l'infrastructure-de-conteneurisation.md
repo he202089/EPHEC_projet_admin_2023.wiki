@@ -30,4 +30,4 @@ On n'utilise ici qu'un volume, `ext_db_data`, qui permet de garder les données 
 
 ## Quid du schéma réseau?
 
-On remarque ici que nous avons des postes internes, `int_test_computer_one` et `int_test_computer_two`, qui simulent des employés de l'entreprise, très pratiques pour effectuer des tests. Les pare-feu devront être correctement implémentés pour éviter toute intrusion externe dans l'Intranet, ou pire, dans la base de données.
+On remarque ici que nous avons des postes internes, `int_test_computer_one` et `int_test_computer_two`, qui simulent des employés de l'entreprise, très pratiques pour effectuer des tests. Les pare-feu devront être correctement implémentés pour éviter toute intrusion externe dans l'Intranet, ou pire, dans la base de données. Il faudra effectuer un lien entre cette dernière et les sites web, et ce lien doit être sécurisé.
