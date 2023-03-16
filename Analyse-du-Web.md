@@ -228,7 +228,9 @@ En effet, Nginx est conçu pour être facilement extensible grâce à ses module
   -Serveur web: la sécurité,gestion des fichiers et leurs autorisations,redirection,restriction d'accès
 
 <br>
-# 6. Conclusion
+
+# 5.Conclusion:
+
 <br>
 -C’est difficile de choisir entre Apache et Nginx mais on peut utiliser Nginx dans notre projet puisqu’il est plus adapté pour être utilisé dans un environnement Docker et comme serveur pour les sites statiques et de plus en plus populaire pour les sites dynamiques.En plus Nginx consomme moins de ressources ce qui est bien pour le développement durable.
 
