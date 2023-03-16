@@ -17,8 +17,17 @@ Les ports sont sous le format `port_hôte:port_conteneur/protocole_transport`.
 | ext_b2b_web      | Site externe B2B | 192.168.2.3 | 443:443/tcp | HTTPS | NGINX | DMZ | Gère le site web externe B2B |
 | ext_mail         | Mail externe | 192.168.2.4 | 993:993/tcp<br>465:465/tcp | IMAP<br>SMTP | Dovecot<br>Postfix | DMZ | Gère les e-mails |
 | ext_vpn          | VPN externe | 192.168.2.20 | 1194:1194/udp | OpenVPN |  OpenVPN | DMZ | Gère l'accès à l'Intranet depuis l'extérieur |
+| ext_db           | BDD externe | 192.168.3.1 | 3306:3306/tcp | MySQL |  MySQL | DMZ | Stocke les données des sites web de façon sécurisée |
 | int_firewall     | Pare-feu interne | | | | UFW | Intranet | Gère l'accès à l'Intranet |
 | int_resolver     | Résolveur interne | 192.168.1.1 | 53:53/tcp<br>53:53/udp | DNS | Bind9 | Intranet | Gère le DNS interne |
 | int_erp_web      | Site interne principal | 192.168.1.2 | 443:443/tcp | HTTPS | NGINX | Intranet | Gère le site web interne principal |
 | int_test_computer_one | PC de test 1 | 192.168.5.1 | | | | Intranet | Permet de tester l'Intranet en tant que "Commerciaux" |
 | int_test_computer_two | PC de test 2 | 192.168.7.1 | | | | Intranet | Permet de tester l'Intranet en tant que "Hangar" |
+
+## Volumes
+
+On n'utilise ici qu'un volume, `ext_db_data`, qui permet de garder les données de la base de données de façon permanente même si les conteneurs redémarrent ou plantent. Il n'est pas nécessaire d'avoir des volumes pour les autres conteneurs car ils utilisent des données statiques.
+
+## Quid du schéma réseau?
+
+On remarque ici que nous avons des postes internes, `int_test_computer_one` et `int_test_computer_two`, qui simulent des employés de l'entreprise, très pratiques pour effectuer des tests. Les pare-feu devront être correctement implémentés pour éviter toute intrusion externe dans l'Intranet, ou pire, dans la base de données.
