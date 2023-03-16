@@ -240,6 +240,7 @@ En effet, Nginx est conçu pour être facilement extensible grâce à ses module
 
 # 6. Bibliographie
 Remarque: chatGPT  peut permettre de trouver des pistes pour les réflexions et c'était juste un point de départ.
+<br>
 [1] : Wikipedia, https://en.wikipedia.org/wiki/Comparison_of_web_server_software, consulté le 07/03/23
 <br>
 [2] :chatGPT ( prompt : quel est le serveur web open source le plus compatible avec PHP ?),consulté le 07/03/23
