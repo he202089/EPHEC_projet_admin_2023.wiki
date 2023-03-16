@@ -1,6 +1,6 @@
 [Voir le schéma](https://www.figma.com/file/WE27iWD6sILDpLd6VhW4nR/Sch%C3%A9mas?node-id=0%3A1&t=GCHzcsPvTSwknlCq-1)
 
-![Infra (3)](https://user-images.githubusercontent.com/32741920/225677446-e2b35260-c1ec-4787-a20a-d143dab780cb.png)
+![Infra](https://user-images.githubusercontent.com/32741920/225720268-41c78b3f-cb31-4983-a763-1585f12e91c4.png)
 
 # Explications
 
@@ -13,7 +13,12 @@ Les ports sont sous le format `port_hôte:port_conteneur/protocole_transport`.
 | ---------------- | ----------- | ------------ | ----- | --------- | ------- | ---- | ----------- |
 | ext_firewall     | Pare-feu externe | | | | UFW | DMZ | Gère l'accès à la DMZ |
 | ext_soa          | SOA externe | 192.168.2.1 | 53:53/tcp<br>53:53/udp | DNS | Bind9 | DMZ | Stocke les informations du domaine |
-| ext_www_web      | Site externe principal | 192.168.2.2 | 443:443/tcp | HTTPS | NGINX | DMZ | Gère le site web principal |
-| ext_b2b_web      | Site externe B2B | 192.168.2.3 | 443:443/tcp | HTTPS | NGINX | DMZ | Gère le site web B2B |
-| ext_mail         | Mail externe | 192.168.2.4 | 993:993/tcp<br>465:465/tcp | IMAP<br>SMTP | | DMZ | Gère les e-mails |
-| ext_vpn          | VPN externe | 192.168.2.20 | 1194:1194/udp | OpenVPN |  OpenVPN | DMZ | Gère l'accès à l'Intranet |
+| ext_www_web      | Site externe principal | 192.168.2.2 | 443:443/tcp | HTTPS | NGINX | DMZ | Gère le site web externe principal |
+| ext_b2b_web      | Site externe B2B | 192.168.2.3 | 443:443/tcp | HTTPS | NGINX | DMZ | Gère le site web externe B2B |
+| ext_mail         | Mail externe | 192.168.2.4 | 993:993/tcp<br>465:465/tcp | IMAP<br>SMTP | Dovecot<br>Postfix | DMZ | Gère les e-mails |
+| ext_vpn          | VPN externe | 192.168.2.20 | 1194:1194/udp | OpenVPN |  OpenVPN | DMZ | Gère l'accès à l'Intranet depuis l'extérieur |
+| int_firewall     | Pare-feu interne | | | | UFW | Intranet | Gère l'accès à l'Intranet |
+| int_resolver     | Résolveur interne | 192.168.1.1 | 53:53/tcp<br>53:53/udp | DNS | Bind9 | Intranet | Gère le DNS interne |
+| int_erp_web      | Site interne principal | 192.168.1.2 | 443:443/tcp | HTTPS | NGINX | Intranet | Gère le site web interne principal |
+| int_test_computer_one | PC de test 1 | 192.168.5.1 | | | | Intranet | Permet de tester l'Intranet en tant que "Commerciaux" |
+| int_test_computer_two | PC de test 2 | 192.168.7.1 | | | | Intranet | Permet de tester l'Intranet en tant que "Hangar" |
