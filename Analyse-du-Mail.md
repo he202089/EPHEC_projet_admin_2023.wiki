@@ -46,16 +46,18 @@ Il faut un firewall afin de s'occuper de l'exposition des ports sur internet
 
 ## Comparatif des logiciels Serveurs Mail: 
 
-surgeMail est une solution tout en un avec une configuration simple mais le prix est beaucoup trop élevé et c’est peu flexible. Dans le cadre d'une entreprise comme WoodyToys le rapport coût / bénéfice. Il n'est pas léger en ressources et possèdes donc une plus grande consommation énergétique. La conséquence de son manque de flexibilité demande aux entreprise de payer un package pour des options non nécéssaire et non personalisable. Format Propriétaire stockage des mails ce qui rends plus difficile en cas de changement
+[6]
+
+surgeMail [9] est une solution tout en un avec une configuration simple mais le prix est beaucoup trop élevé et c’est peu flexible. Dans le cadre d'une entreprise comme WoodyToys le rapport coût / bénéfice. Il n'est pas léger en ressources et possèdes donc une plus grande consommation énergétique. La conséquence de son manque de flexibilité demande aux entreprise de payer un package pour des options non nécéssaire et non personalisable. Format Propriétaire stockage des mails ce qui rends plus difficile en cas de changement
 
 Agixen est peu utilisé dans le monde de l’entreprise et le prix n’est pas fixe si jamais un user se rajoute. c’est peu flexible. il est assez lourd comparé au solution comme postfix et Dovecot. Format Propriétaire stockage des mails ce qui rends plus difficile en cas de changement
 
 Exim : est gratuit flexible mais ne possède que le SMTP. Il est peu utilisé et possède moins de documentation. Il n'a pas d'addon natif comme ses concurents. Format maildir pour le stockage des mails
 
 
-PostFix : est gratuit flexible facile d’administration. SMTP uniquement. Facilité de mise en place. Beacoup de fichier de configuration et une grande communautée. Gère les mécanisme de sécurité comme SPF, DKIM et DMARC. Performant dans l'envoi de plusieurs mail en même temps. Peut être adapté via des addons pour correspondre au attente utilisateurs spécifique via des addons. Des fournisseurs Externes peuvent s'occuper du support commerical pour la maintenance ou upgrade.Format maildir pour le stockage des mails
+PostFix : [8]  est gratuit flexible facile d’administration. SMTP uniquement. Facilité de mise en place. Beacoup de fichier de configuration et une grande communautée. Gère les mécanisme de sécurité comme SPF, DKIM et DMARC. Performant dans l'envoi de plusieurs mail en même temps. Peut être adapté via des addons pour correspondre au attente utilisateurs spécifique via des addons. Des fournisseurs Externes peuvent s'occuper du support commerical pour la maintenance ou upgrade.Format maildir pour le stockage des mails
 
-Dovecot :gratuit facile d’administration documentation présente. IMAP(S) et Pop3(S) disponible. Protocol IMAP et POP3. Demande peu de ressources (donc moins de consomation et moins de CO2). Possibilité de sécurisation par SSL/TLS. Possibilité de mise en place d'anti spam avec SPAMASSASIN. Support facile de la gestion de quota par user. Emplacement des mails.Format maildir pour le stockage des mails
+Dovecot [4]  :gratuit facile d’administration documentation présente. IMAP(S) et Pop3(S) disponible. Protocol IMAP et POP3. Demande peu de ressources (donc moins de consomation et moins de CO2). Possibilité de sécurisation par SSL/TLS. Possibilité de mise en place d'anti spam avec SPAMASSASIN. Support facile de la gestion de quota par user. Emplacement des mails.Format maildir pour le stockage des mails
 
 ##  **Notre Solutions**:
 
@@ -66,7 +68,7 @@ PostFix est connu pour sa fiabilité, sa sécurité et sa capacité à gérer un
 
 Pour l’accès aux mails depuis l’application Outlook me semble la solution la plus adapté comme client mail.[3]
 Elle permet d’y avoir accès sur Mac/Windows/Android/iOS/IpadsOS. Elle a des fonctions intégré d’insertion rapide de documents PDF WORD et autres. Elle a la possibilité d’avoir accès aux contacts depuis le répertoire du device ( Android/IOS/IpadOS) [1]
- Pour les adeptes linux ou retissant à l’application Outlook, une alternative existe Mozilla Thunderbird.  Elles permettent tous deux de recevoir mail depuis l’extérieur et de recevoir des notifications en cas de mails entrants. [2]
+ Pour les adeptes linux ou retissant à l’application Outlook, une alternative existe Mozilla Thunderbird.  Elles permettent tous deux de recevoir mail depuis l’extérieur et de recevoir des notifications en cas de mails entrants. [2] [5] 
 
 
 ## Indications pour la configuration : 
@@ -82,22 +84,33 @@ et d'autres en cname vers MX comme imap stmp et mail
 
 
 
+
 ## Schémas réseaux
 
-![](linkschemas.png)
-
-Notre serveur mail se trouve en DMZ pour qu'il soit accessible depuis l'extérieur. De plus ce service ne doit pas être dans le même réseaux que la DB.
-
-les ports utilisés sont 965 et 465 ( C'est ports seront exposés vers l'extérieur vers internet)
+![](https://user-images.githubusercontent.com/32741920/225356804-6695f7f9-5104-4ab7-a08d-2849d8e6fd77.png)
 
 
+## Choix architecturaux: 
+
+Nous avons 3 zones où nous pouvons mettre nos services nécessaire au mail. La zone user,La Dmz, La Trusted Zone. La dmz est isolé du réseaux via un firewall.Ce qui peut éviter en cas de cyberattaques d'affecter le réseau interne de Woodytoys. La DMZ est la zone qui à un accès direct à internet ce qui est nécéssaire pour un server mail néamoins elle est controlée par un firewall laissant uniquement les port nécessaires ouvert vers l'extérieur exposés sur internet. En Général, un serveur mail est en DMZ (source cours admin 3 théorie de M. VANLEBERGHE)
+
+
+### emplacement des mails et ajout d'user
+
+Emplacement des mails Postfix la liste d'attente pour les mails en envois se trouve dans  /var/spool/postfix/.  
+Pour l'emplacement des mails reçus sur les différentes boites, Dovecot les stock dans /var/mail/"nomdomaine"/"nomuser"[10]. 
+Néanmoins d'après la documentation de Dovecot en modifiant le paramètre mail_location dans /etc/dovecot/dovecot.conf 
+
+Pour ajouter un User, il faut d'abord ajouter un user à l'os et lui definir un mot de passe ensuite ajouter l'user dans la DB ou le fichier de conf /etc/dovecot/dovecot.conf.
+
+Dans postfix il faut aller dans le fichier /etc/postfix/virtual pour definir l'user et le relier à un alias mail
 
 
 
 
 
 
-# X. Bibliographie.
+# Bibliographie.
 
 [1] Contributeurs aux projets Wikimedia. (2023a, janvier 23). Microsoft Outlook. https://fr.wikipedia.org/wiki/Microsoft_Outlook  
 [2] Contributeurs aux projets Wikimedia. (2023b, mars 15). Mozilla Thunderbird. https://fr.wikipedia.org/wiki/Mozilla_Thunderbird.  
@@ -110,12 +123,16 @@ les ports utilisés sont 965 et 465 ( C'est ports seront exposés vers l'extéri
 Pricing | Axigen. (s. d.). https://www.axigen.com/buy/.    
 Raphaël Andrieu. (s. d.). Mise en place d’un serveur de messagerie sous PostFix. andri.fr. https://andri.fr/wp-content/uploads/2020/01/PostFix.pdf.   
 [9] SurgeMail. (2022, 2 février). Mail Server Software - SurgeMail. https://surgemail.com/.  
-Wikipedia contributors. (2023, 19 janvier). Comparison of mail servers. Wikipedia. https://en.wikipedia.org/wiki/Comparison_of_mail_servers.   
- 
+Wikipedia contributors. (2023, 19 janvier). Comparison of mail servers. Wikipedia. https://en.wikipedia.org/wiki/Comparison_of_mail_servers. 
+[10] dovecot https://doc.dovecot.org/configuration_manual/quick_configuration/
+
+
 Intelligence Artificielle: 
 Dans le cadre de cette analyse, j'ai recueilli des informations à l'aide de OpenAI et chat GPT Plus.  
-voici les inputs données:
-
+voici les inputs données:   
+Quels sont les différentes choses à prendre en compte lors de l'installation d'un server mail.  
+A quoi faut-il faire attention pour implémenter un serveur mail.  
+Comment choisir son serveur mail pour une entreprise de type PME.  
 
 
 
