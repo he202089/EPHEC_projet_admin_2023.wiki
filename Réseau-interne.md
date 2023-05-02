@@ -21,8 +21,8 @@ Le serveur web interne. Il fonctionne sous apache2 avec une couche de php afin d
 # Comment trouver  de l'information pour le troubleshooter en cas de dysfonctionnement?
 ## Docker logs
 
--Puisque on travaille avec des containers on peut se baser sur les logs d'un container en utilisant la commande: `docker logs <id_conteneur>` (on obtient l'id du container on tapant la commande `docker container ls`)
--On peut voir les logs  en temps réel avec la commande : `docker logs -f <my-container>`
+-Puisque on travaille avec des containers on peut se baser sur les logs d'un container en utilisant la commande: `docker logs <id_conteneur>` (on obtient l'id du container on tapant la commande `docker container ls`) <br>
+-On peut voir les logs  en temps réel avec la commande : `docker logs -f <my-container>`<br>
 -C'est possible d'enregistrer les logs docker dans un fichier texte: `docker logs <my-container> > logs.txt`
 
 ## Postfix
