@@ -20,7 +20,7 @@ Le serveur web interne. Il fonctionne sous apache2 avec une couche de php afin d
 
 # Comment gérer les nouveaux utilisateurs?
 Il est possible d'ajouter de nouveaux utilisateurs, afin qu'ils puissent accéder à leur boite mail. Pour ce faire, il suffit de se rendre sur le conteneur du serveur mail et d'y utiliser la commande `adduser`. Il faut, bien entendu, penser à définir un mot de passe à l'utilisateur avec `passwd`.
-
+(De même si un employé quitte l'entreprise on doit supprimer ses données d'authentification pour lui empêcher par exemple d'envoyer des spams avec l'adresse email de l'entreprise)
 # Comment trouver  de l'information pour le troubleshooter en cas de dysfonctionnement?
 ## Docker logs
 
