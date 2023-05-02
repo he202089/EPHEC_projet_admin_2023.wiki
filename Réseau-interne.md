@@ -63,8 +63,11 @@ On peut utiliser Syslog où là  Dovecot utilise 5 niveaux de journalisation dif
 
 -logs:
 	`tail -n (nombre de ligne max)/var/log/apache2/error.log`
+<br>
+
 -logs d'accès:
 	`tail -n (nombre de ligne max) /var/log/apache2/access.log`
+<br>
 -logs d'accès en direct:
 	`tail -f /var/log/apache2/access.log`
 
@@ -72,10 +75,13 @@ On peut utiliser Syslog où là  Dovecot utilise 5 niveaux de journalisation dif
 
 -logs:
 	`tail -n (nombre de lignes max)/var/log/mysql/error.log`
+<br>
 -logs en temps réel:
 	`sudo tail -f /var/log/mysql/error.log`
+<br>
 -logs requêtes mysql:
 	`sudo tail -n (nombre de lignes max) /var/log/mysql/slow-query.log`
+<br>
 - logs en temps réel requêtes mysql:
 	`sudo tail -f /var/log/mysql/slow-query.log`
 
