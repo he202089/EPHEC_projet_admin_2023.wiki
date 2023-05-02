@@ -85,7 +85,7 @@ On peut utiliser Syslog où là  Dovecot utilise 5 niveaux de journalisation dif
        -**Problèmes de mémoire** : Surveillez l'utilisation de la mémoire des conteneurs avec des outils tels que `docker stats`. Ajoutez
 		 plus de mémoire à votre machine hôte ou réduisez la quantité de mémoire utilisée par les conteneurs.
 
-	-**Problèmes de permissions** : Assurez-vous que les fichiers et les répertoires à l'intérieur des conteneurs sont correctement configurés
+       -**Problèmes de permissions** : Assurez-vous que les fichiers et les répertoires à l'intérieur des conteneurs sont correctement configurés
 		 avec les autorisations appropriées. Utilisez des options telles que `USER` dans les fichiers Dockerfile pour spécifier les        utilisateurs et les groupes à l'intérieur des conteneurs.
 
 	-**Problèmes de stockage** : Assurez-vous que les volumes Docker sont correctement configurés et accessibles aux conteneurs.
@@ -97,33 +97,33 @@ On peut utiliser Syslog où là  Dovecot utilise 5 niveaux de journalisation dif
 
 ## Postfix
 
--**"Relay access denied"** :  cette erreur se produit lorsque Postfix refuse de relayer un message vers une adresse e-mail spécifique,
+-**Relay access denied** :  cette erreur se produit lorsque Postfix refuse de relayer un message vers une adresse e-mail spécifique,
 		 car il n'est pas autorisé à le faire.Pour résoudre l'erreur "Relay access denied", vous pouvez ajouter l'adresse IP du serveur de messagerie distant 
 		à la liste des adresses autorisées à relayer les messages. Vous pouvez ajouter l'adresse IP en éditant le fichier de configuration main.cf :
 		`relayhost = [<adresse_IP>]`
 		Ensuite, redémarrez le service Postfix : `sudo service postfix restart`
 
-		-**"Recipient address rejected"** :  cette erreur se produit lorsqu'une adresse e-mail destinataire est rejetée pour une raison quelconque,
+-**Recipient address rejected** :  cette erreur se produit lorsqu'une adresse e-mail destinataire est rejetée pour une raison quelconque,
 		 comme une adresse e-mail invalide ou une erreur de configuration dans le serveur de messagerie de destination.
 
-		-**"Connection timed out"** :  cette erreur se produit lorsqu'une tentative de connexion à un autre serveur de messagerie échoue,
+-**Connection timed out** :  cette erreur se produit lorsqu'une tentative de connexion à un autre serveur de messagerie échoue,
 		 car la connexion ne peut pas être établie dans un délai raisonnable.
 		Pour résoudre l'erreur "Connection timed out", vérifiez que le serveur de messagerie distant est accessible et que les paramètres de connexion
 		 sont corrects. Vous pouvez tester la connectivité en utilisant la commande telnet : `telnet <adresse_IP> 25`
 		Assurez-vous que la connexion est établie. Si la connexion échoue, vérifiez les paramètres de pare-feu et de réseau pour vous assurer      que la connexion est autorisée.
 		 Vous pouvez également vérifier les paramètres de configuration de Postfix pour vous assurer qu'ils sont corrects.
-		-**Erreur "Mailbox unavailable"** : cela se produit lorsqu'un utilisateur tente d'envoyer un message à une adresse e-mail qui n'existe pas.
+-**Erreur Mailbox unavailable** : cela se produit lorsqu'un utilisateur tente d'envoyer un message à une adresse e-mail qui n'existe pas.
 		 Pour résoudre ce problème, vérifiez que l'adresse e-mail est correcte et que le serveur de messagerie est capable de la livrer.
-		-**Erreur "Virtual mailbox not found"** : cela se produit lorsqu'un utilisateur tente d'envoyer un message à une adresse e-mail qui est configurée comme 
+-**Erreur Virtual mailbox not found** : cela se produit lorsqu'un utilisateur tente d'envoyer un message à une adresse e-mail qui est configurée comme 
 		une boîte aux lettres virtuelle, mais qui n'existe pas dans la configuration de Postfix. Pour résoudre ce problème, ajoutez la boîte aux lettres virtuelle à la configuration de Postfix.Vous pouvez le faire en éditant le fichier de configuration de Postfix, master.cf :
-		`virtual_mailbox_domains = <domaine>
-		virtual_mailbox_maps = hash:/etc/postfix/vmailbox
-		virtual_alias_maps = hash:/etc/postfix/virtual`
+		`virtual_mailbox_domains = <domaine>`
+		`virtual_mailbox_maps = hash:/etc/postfix/vmailbox`
+		`virtual_alias_maps = hash:/etc/postfix/virtual`
 		Ensuite, créez les fichiers de mappage :
-		`sudo touch /etc/postfix/vmailbox
-		sudo touch /etc/postfix/virtual	`
+		`sudo touch /etc/postfix/vmailbox`
+		`sudo touch /etc/postfix/virtual`
 		Et ajoutez les adresses e-mail dans les fichiers de mappage.
-		-**Erreur "fatal: parameter inet_interfaces: no local interface found for ::1"** : cela se produit lorsqu'une configuration de Postfix n'est pas correcte.
+-**Erreur fatal: parameter inet_interfaces: no local interface found for ::1** : cela se produit lorsqu'une configuration de Postfix n'est pas correcte.
 		 Pour résoudre ce problème, vérifiez que la variable inet_interfaces dans le fichier de configuration main.cf est définie correctement:
 		`inet_interfaces = all`
 		Ensuite, redémarrez le service Postfix : `sudo service postfix restart`
