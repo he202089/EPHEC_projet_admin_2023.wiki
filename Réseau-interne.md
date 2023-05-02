@@ -38,13 +38,13 @@ Note : les messages les plus importants apparaissent en DÉBUT de sortie. Les me
 
 La nature de chaque problème est indiquée comme suit :
 
-    **panic** indique un problème dans le logiciel lui-même que seul un programmeur peut régler. Postfix ne peut démarrer tant qu'il n'est pas fixé.
+    <strong>panic</strong> indique un problème dans le logiciel lui-même que seul un programmeur peut régler. Postfix ne peut démarrer tant qu'il n'est pas fixé.
 
-    **fatal** résultat d'un fichier manquant, de permissions incorrectes, de pramètres incorrects dans les fichiers de configuration que vous pouvez résoudre. Postfix ne peut démarrer tant qu'il n'est pas fixé.
+    <strong>fatal</strong> résultat d'un fichier manquant, de permissions incorrectes, de pramètres incorrects dans les fichiers de configuration que vous pouvez résoudre. Postfix ne peut démarrer tant qu'il n'est pas fixé.
 
-    **error** rapporte une erreur fatale or non. Postfix ne peut démarrer tant qu'il n'est pas fixé.
+    <strong>error</strong> rapporte une erreur fatale or non. Postfix ne peut démarrer tant qu'il n'est pas fixé.
 
-    **warning** indique une erreur non fatale. Ce sont des problèmes que vous pouvez ne pas être apte à régler (tels un serveur DNS fonctionnant mal quelque part sur le réseau) mais peut également indiquer une erreur de configuration locale qui peut devenir un problème ultérieurement.
+    <strong>warning</strong> indique une erreur non fatale. Ce sont des problèmes que vous pouvez ne pas être apte à régler (tels un serveur DNS fonctionnant mal quelque part sur le réseau) mais peut également indiquer une erreur de configuration locale qui peut devenir un problème ultérieurement.
 
 ## Dovecot
 La commande `doveadm log errors` permet d'afficher les 1000 derniers messages d'erreurs
