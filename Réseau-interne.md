@@ -82,7 +82,7 @@ On peut utiliser Syslog où là  Dovecot utilise 5 niveaux de journalisation dif
 -logs requêtes mysql:
 	`sudo tail -n (nombre de lignes max) /var/log/mysql/slow-query.log`
 <br>
-- logs en temps réel requêtes mysql:
+-logs en temps réel requêtes mysql:
 	`sudo tail -f /var/log/mysql/slow-query.log`
 
 # Quelques erreurs fréquentes dans le configurations et comment les corriger
