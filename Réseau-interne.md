@@ -20,9 +20,11 @@ Le serveur web interne. Il fonctionne sous apache2 avec une couche de php afin d
 
 # Comment trouver  de l'information pour le troubleshooter en cas de dysfonctionnement?
 ## Docker logs
--Puisque on travaille avec des containers on peut se baser sur les logs d'un container en utilisant la commande: `docker logs <id_conteneur>` (on obient l'id du container on tapant la commande `docker container ls`)
+
+-Puisque on travaille avec des containers on peut se baser sur les logs d'un container en utilisant la commande: `docker logs <id_conteneur>` (on obtient l'id du container on tapant la commande `docker container ls`)
 -On peut voir les logs  en temps réel avec la commande : `docker logs -f <my-container>`
 -C'est possible d'enregistrer les logs docker dans un fichier texte: `docker logs <my-container> > logs.txt`
+
 ## Postfix
 - Postfix enregistre tous les échec et succès de livraison dans un fichier journal. Ce fichier est généralement `/var/log/maillog` ou `/var/log/mail` ; le chemin exact est défini dans le fichier `/etc/syslog.conf`.
 
@@ -34,13 +36,14 @@ Note : les messages les plus importants apparaissent en DÉBUT de sortie. Les me
 
 La nature de chaque problème est indiquée comme suit :
 
-    **"panic"** indique un problème dans le logiciel lui-même que seul un programmeur peut régler. Postfix ne peut démarrer tant qu'il n'est pas fixé.
+    **panic** indique un problème dans le logiciel lui-même que seul un programmeur peut régler. Postfix ne peut démarrer tant qu'il n'est pas fixé.
 
-    **"fatal"** résultat d'un fichier manquant, de permissions incorrectes, de pramètres incorrects dans les fichiers de configuration que vous pouvez résoudre. Postfix ne peut démarrer tant qu'il n'est pas fixé.
+    **fatal** résultat d'un fichier manquant, de permissions incorrectes, de pramètres incorrects dans les fichiers de configuration que vous pouvez résoudre. Postfix ne peut démarrer tant qu'il n'est pas fixé.
 
-    **"error"** rapporte une erreur fatale or non. Postfix ne peut démarrer tant qu'il n'est pas fixé.
+    **error** rapporte une erreur fatale or non. Postfix ne peut démarrer tant qu'il n'est pas fixé.
 
-    **"warning"** indique une erreur non fatale. Ce sont des problèmes que vous pouvez ne pas être apte à régler (tels un serveur DNS fonctionnant mal quelque part sur le réseau) mais peut également indiquer une erreur de configuration locale qui peut devenir un problème ultérieurement.
+    **warning** indique une erreur non fatale. Ce sont des problèmes que vous pouvez ne pas être apte à régler (tels un serveur DNS fonctionnant mal quelque part sur le réseau) mais peut également indiquer une erreur de configuration locale qui peut devenir un problème ultérieurement.
+
 ## Dovecot
 La commande `doveadm log errors` permet d'afficher les 1000 derniers messages d'erreurs
 On peut utiliser Syslog où là  Dovecot utilise 5 niveaux de journalisation différents :
