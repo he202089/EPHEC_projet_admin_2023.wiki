@@ -18,6 +18,9 @@ Le résolveur de l'entreprise. Il contient le fichier de configuration `named.co
 # web
 Le serveur web interne. Il fonctionne sous apache2 avec une couche de php afin de pouvoir récupérer les données de la BDD. Le dossier html est la racine du site web, fonctionnant sur le port 80.
 
+# Comment gérer les nouveaux utilisateurs?
+Il est possible d'ajouter de nouveaux utilisateurs, afin qu'ils puissent accéder à leur boite mail. Pour ce faire, il suffit de se rendre sur le conteneur du serveur mail et d'y utiliser la commande `adduser`. Il faut, bien entendu, penser à définir un mot de passe à l'utilisateur avec `passwd`.
+
 # Comment trouver  de l'information pour le troubleshooter en cas de dysfonctionnement?
 ## Docker logs
 
