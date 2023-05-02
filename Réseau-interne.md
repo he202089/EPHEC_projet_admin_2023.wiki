@@ -23,6 +23,7 @@ Il est possible d'ajouter de nouveaux utilisateurs, afin qu'ils puissent accéde
 <br>(De même si un employé quitte l'entreprise on doit supprimer ses données d'authentification pour lui empêcher par exemple d'envoyer des spams avec l'adresse email de l'entreprise)
 
 #En ce qui concerne les mises à jour
+<br>
 Pour les Dockerfiles (de client_1, client_2, mail et web)  on ajoute la commande `RUN apt -y update` qui permet de mettre à jour les paquets disponibles dans les sources de l'APT (Advanced Packaging Tool) du système d'exploitation utilisé dans l'image Docker (dans notre cas ubuntu).
 Plus précisément, la commande `apt -y update` met à jour les index de paquets disponibles dans les sources de l'APT, qui sont stockés dans la base de données locale du système. Elle récupère les informations de version et de dépendances des paquets disponibles dans les sources et les stocke localement pour une utilisation ultérieure.
 <br>
