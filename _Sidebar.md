@@ -6,7 +6,7 @@
   * [Analyse du Web](https://github.com/Amauryeen/EPHEC_projet_admin_2023/wiki/Analyse-du-Web)
 
 # Configurations
- * [configuration du Cloud](https://github.com/Amauryeen/EPHEC_projet_admin_2023/wiki/Configuration-du-Cloud)
+  * [Configuration du Cloud](https://github.com/Amauryeen/EPHEC_projet_admin_2023/wiki/Configuration-du-Cloud)
 
 # Schémas
   * [Schéma du réseau WoodyToys](https://github.com/Amauryeen/EPHEC_projet_admin_2023/wiki/Sch%C3%A9ma-du-r%C3%A9seau-WoodyToys)
@@ -16,3 +16,4 @@
   * [Réseau interne](https://github.com/Amauryeen/EPHEC_projet_admin_2023/wiki/R%C3%A9seau-interne) 
 
 # Analyses de sécurité
+  * [Analyse de sécurité de la BD](https://github.com/Amauryeen/EPHEC_projet_admin_2023/wiki/Analyse-de-s%C3%A9curit%C3%A9-de-la-BD)
