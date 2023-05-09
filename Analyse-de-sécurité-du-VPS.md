@@ -20,3 +20,5 @@ Un accès non autorisé à la salle des serveurs a une probabilité plutôt moye
 Un bruteforce de mot de passe a une importante probabilité d’arriver, et aura un impact important sur la sécurité.
 - ************Faille de sécurité car OS/service pas à jour:************ une autre situation à problèmes est le manque de mises à jour des services ou du système d’exploitation. En effet, des failles de sécurité sont souvent détectées et des mises à jours servent à les corriger.
 Une faille de sécurité a une importante probabilité d’arriver, et aura un impact moyen sur la sécurité.
+
+à continuer
