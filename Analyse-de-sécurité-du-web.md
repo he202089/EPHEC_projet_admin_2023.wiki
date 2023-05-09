@@ -69,6 +69,16 @@ Voici quelques exemples de contre-mesures pour chaque menace :
 * Utiliser des images Docker sécurisées : Utilisez des images Docker provenant de sources de confiance et qui ont été construites à l'aide de contrôles de sécurité intégrés. Vérifiez également régulièrement les images pour détecter les vulnérabilités et les mises à jour de sécurité.
 * Surveiller régulièrement l'environnement : Surveillez régulièrement l'environnement pour détecter les nouvelles vulnérabilités et les nouvelles menaces potentielles. Utiliser des outils de surveillance tels que ELK Stack ou Prometheus pour surveiller les journaux système, les performances du serveur et les anomalies potentielles.
 
+<table>
+
+<tr> <td>Menace</td> <td>Probabilité</td><td>Impact</td><td> Estimation du risque</td><td>Contre-mesure</td> </tr>
+<tr> <td>piratage du site web </td> <td>moyenne</td><td>fort</td><td> élevée</td><td>mise à jour régulière;mettre en place un pare-feux</td> </tr>
+<tr> <td>Injections SQL</td> <td>moyenne</td><td>fort</td><td> élevée</td><td>Sécurisation des champs d'input</td> </tr>
+<tr> <td> Accès non autorisé depuis le réseau</td> <td>moyenne</td><td>fort</td><td> élevée</td><td>connexions sécurisées (SSL/TLS) ;Utilisation de pare-feux</td> </tr>
+<tr> <td>accès non autorisé aux données</td> <td>moyenne</td><td>fort</td><td> élevée </td><td>cryptographie ;bonne gestion des accès</td> </tr>
+
+
+</table>
 
 
 
