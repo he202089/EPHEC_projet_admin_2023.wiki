@@ -1,12 +1,13 @@
 ## Quels sont les biens à protéger? 
-Les zones de DNS : zones de DNS contiennent des enregistrements DNS, associant des noms de domaine à des adresses IP. 
-Les configurations de serveur: La configuration du serveur contient des informations sur la configuration et l'utilisation des serveurs DNS. 
-Les informations d'identification:  Les informations d'identification permettent de se connecter au serveur qui contient le dns et faire d'éventuelle modification.
-Les enregistrements DNS: Les enregistrements DNS contiennent des informations sur les noms de domaine, les adresses IP et les enregistrements de messagerie.
+Les zones de DNS : zones de DNS contiennent des enregistrements DNS, associant des noms de domaine à des adresses IP. <br>
+Les configurations de serveur: La configuration du serveur contient des informations sur la configuration et l'utilisation des serveurs DNS. <br>
+Les informations d'identification:  Les informations d'identification permettent de se connecter au serveur qui contient le dns et faire d'éventuelle modification.<br>
+Les enregistrements DNS: Les enregistrements DNS contiennent des informations sur les noms de domaine, les adresses IP et les enregistrements de messagerie.<br>
 
 
-# Quelles sont leurs vulnérabilités et les menaces qui en découlent?  
-Ils y a plusieurs type de vulnérabilités et de menaces comme : Attaques par déni de service (DoS), Attaques de déni de service distribuées (DDoS) ,Attaques de spoofing DNS , Attaques par cache poisoning, Vulnérabilités du logiciel (bind 9), Attaques de reconnaissance, Vulnérabilités de l’OS :
+# Quelles sont leurs vulnérabilités et les menaces qui en découlent?  <br>
+Ils y a plusieurs type de vulnérabilités et de menaces comme : Attaques par déni de service (DoS), Attaques de déni de service distribuées (DDoS) ,Attaques de spoofing DNS , Attaques par cache poisoning, Vulnérabilités du logiciel (bind 9), Attaques de reconnaissance, Vulnérabilités de l’OS :<br>
+
 Attaques par déni de service (DoS) : Le principe de cette attaque, est qu’une machine envoie plein de requête vers un serveur DNS en même temps dans le but de surcharger le serveur Dns et de le rendre inaccessible
 Attaques de déni de service distribuées (DDoS) : similaire à une attaque DOS mais avec plusieurs machines souvent des machines infectées (Zombies). Le but est d’inonder de requête simultanées avec plusieurs machines sur un même serveur DNS.
 Attaques de spoofing DNS : est une technique pour pour manipuler le système de noms de domaine afin de rediriger le trafic vers un serveur malveillant en falsifiant les informations de réponse DNS pour rediriger vers une adresse IP différente.
