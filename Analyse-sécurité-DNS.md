@@ -1,5 +1,5 @@
 ## Quels sont les biens à protéger? 
-Les zones de DNS : zones de DNS contiennent des enregistrements DNS, associant des noms de domaine à des adresses IP.
+**Les zones de DNS** : zones de DNS contiennent des enregistrements DNS, associant des noms de domaine à des adresses IP.
 
 Les configurations de serveur: La configuration du serveur contient des informations sur la configuration et l'utilisation des serveurs DNS.
 
