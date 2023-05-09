@@ -30,6 +30,19 @@ Les biens qui doivent être protégés sont nombreux, parmi eux on peut citer :
 * Attaques par déni de service (DDoS) : Les connexions réseau peuvent être submergées par des attaques par déni de service, entraînant une indisponibilité du service pour les utilisateurs légitimes.
 * Sanctions légales : Les violations de la sécurité des connexions réseau peuvent entraîner des sanctions légales, telles que des amendes ou des poursuites judiciaires.
 # 4.	Classement des menaces en fonction du risque 
+## 4.1   Vulnérabilité du serveur Nginx :
+* Risque élevé : perturbation de l'activité, perte de données et sanctions légales.
+* Probabilité d'occurrence élevée : Le serveur Nginx est un élément central du système, et une vulnérabilité dans son code ou sa configuration peut être exploitée pour perturber le fonctionnement normal du système.
+## 4.2	Vulnérabilité des conteneurs Docker :
+* Risque faible à modéré : perturbation de l'activité, perte de données et sanctions légales.
+* Probabilité d'occurrence faible à modérée : Les conteneurs Docker sont relativement nouveaux dans l'environnement de développement et de déploiement des applications, et leur sécurité peut être compromise si les bonnes pratiques ne sont pas suivies ou si les correctifs de sécurité ne sont pas appliqués régulièrement.
+## 4.3	Vulnérabilité des données sensibles :
+* Risque élevé : perte de confidentialité des données sensibles, perturbation de l'activité et sanctions légales.
+* Probabilité d'occurrence élevée : Si les données sensibles sont stockées sans aucune protection adéquate, ou si les accès aux données sensibles ne sont pas correctement contrôlés, les risques de violation de la confidentialité des données peuvent être très élevés.
+## 4.4	Vulnérabilité des connexions réseau :
+* Risque modéré : compromission des connexions sécurisées, attaques par déni de service (DDoS) et sanctions légales.
+* Probabilité d'occurrence modérée : Les connexions réseau peuvent être exposées à des attaques depuis l'Internet, mais elles peuvent être protégées efficacement par des mesures de sécurité appropriées.
+
 # 5.	Les contre-mesures
 Voici quelques exemples de contre-mesures pour chaque menace : 
 ## 5.1 	Vulnérabilité du serveur Nginx      
@@ -40,6 +53,26 @@ Voici quelques exemples de contre-mesures pour chaque menace :
 * Application régulière de correctifs de sécurité pour les images Docker.
 * Utilisation de conteneurs Docker avec des contrôles de sécurité intégrés pour minimiser les vulnérabilités.
 * Mise en place de mesures de sécurité pour limiter les risques de compromission des conteneurs Docker.
+## 5.3 	Vulnérabilité des données sensibles :
+* Utilisation de la cryptographie pour protéger les données sensibles en transit et au repos.
+* Mise en place d'une gestion des accès et des identités pour contrôler l'accès aux données sensibles.
+* Application de normes et de bonnes pratiques en matière de sécurité pour la collecte, le stockage et la gestion des données sensibles.
+## 5.4  Vulnérabilité des connexions réseau :
+* Mise en place de connexions sécurisées (SSL/TLS) pour protéger les connexions réseau.
+* Configuration correcte des protocoles de sécurité pour limiter les risques d'attaques par déni de service (DDoS).
+* Utilisation de pare-feux pour filtrer le trafic entrant et sortant.
+# 6.	Mise en place des contre-mesures
+* Mettre en place les correctifs de sécurité : s'Assurez que le serveur web, les systèmes d'exploitation sous-jacents et les images Docker sont à jour avec les derniers correctifs de sécurité pour minimiser les risques de vulnérabilités connues.
+* Configurer les pare-feux : Configurez les pare-feux pour limiter l'accès au serveur web depuis Internet et pour filtrer le trafic entrant et sortant. Utilisez également des pare-feux applicatifs pour filtrer le trafic HTTP/HTTPS et minimiser les risques d'attaques par injection SQL et autres attaques de sécurité.
+* Utiliser la cryptographie : Utilisez la cryptographie pour protéger les données sensibles en transit et au repos. Utilisez des certificats SSL/TLS pour protéger les connexions réseau et les communications entre les applications web et les bases de données.
+* Mettre en place des tests de sécurité réguliers : Mettez en place des tests de sécurité réguliers pour identifier les vulnérabilités et les menaces potentielles. Les tests de pénétration peuvent être effectués à l'aide d'outils tels que OWASP ZAP ou Burp Suite.
+* Utiliser des images Docker sécurisées : Utilisez des images Docker provenant de sources de confiance et qui ont été construites à l'aide de contrôles de sécurité intégrés. Vérifiez également régulièrement les images pour détecter les vulnérabilités et les mises à jour de sécurité.
+* Surveiller régulièrement l'environnement : Surveillez régulièrement l'environnement pour détecter les nouvelles vulnérabilités et les nouvelles menaces potentielles. Utiliser des outils de surveillance tels que ELK Stack ou Prometheus pour surveiller les journaux système, les performances du serveur et les anomalies potentielles.
+
+
+
+
+
 
 
 
