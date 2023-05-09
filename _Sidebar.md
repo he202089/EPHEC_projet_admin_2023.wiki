@@ -17,4 +17,4 @@
 
 # Analyses de sécurité
   * [Analyse de sécurité de la BD](https://github.com/Amauryeen/EPHEC_projet_admin_2023/wiki/Analyse-de-s%C3%A9curit%C3%A9-de-la-BD)
-  * [Analyse de sécurité du Web]
+  * [Analyse de sécurité du Web](https://github.com/Amauryeen/EPHEC_projet_admin_2023/wiki/Analyse-de-s%C3%A9curit%C3%A9-du-web)
