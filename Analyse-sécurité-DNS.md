@@ -108,10 +108,22 @@ Mise en place d'un pare-feu et filtrer le trafic non autorisé. Mettre en place 
 **Attaques par cache poisoning:**
 Mettre en place DNSSEC : ce protocole qui permet de nous garantir l'intégrité et l'authenticité des réponses DNS en utilisant des signatures numériques
 
-Vulnérabilités de l'OS:
+**Vulnérabilités de l'OS:**
 
 
 # Mettre en place les contre-mesures:
+
+**Pour la zone interne soa et resolver:**
+il faut mettre mettre à jour l'os et la version de bind 9 via aptitude. Mettre en place un pare-feu comme UFW et laisser les port 53 en tcp et udp ouvert uniquement. Dans le cadre de docker, il faut exposer le port 53 vers la machine hôte via expose en (tcp et udp) également.  
+
+
+
+
+**Pour Le SOA externe:**
+
+**Mettre en place DNSSEC:** Il va nous permettre de nous prémunir contre le cache Poisoning. On génere deux paires de clés.
+Ensuite on va activer dans les fichiers named.conf.option de bind 9 l'option  dnssec-enable et dnssec-validation. Ensuite on doit inclure les fichier ksk et zsk dans le fichier de zone. Puis il faut signer notre zone et rajouter dans named.conf.local file “db.irrashai.net.signed”
+**Mettre en place un pare-feu** comme UFW et laisser les port 53 en (udp et tcp) ouvert uniquement.  Dans le cadre de docker, il faut exposer le port 53 vers la machine hôte via expose en tcp et udp également. 
 
 # Documenter les risques résiduels:
 # Assurer la maintenance (plan de suivi, monitoring, stratégies de réaction/mitigation, …):
