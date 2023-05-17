@@ -27,9 +27,7 @@ Ils y a plusieurs type de vulnérabilités et de menaces comme : Attaques par d�
 
 **Vulnérabilités de l’OS** : Un système d’exploitation peuvent posséder des vulnérabilités de sécurités. Comme des erreurs de programmations au sein de l’os. Des failles d’authentification qui permettent à l’attaquant de se faire passer pour un user via une faille.  
 
-	
-
-Pour chaque menace, quels sont les risques associés ?  Risque = probabilité d’occurrence de la menace x impact de la menace :
+**Pour chaque menace, quels sont les risques associés ?** Risque = probabilité d’occurrence de la menace x impact de la menace :
 Attaques de déni de service distribuées (DDoS)
 Attaques par déni de service (DoS)
 Attaques de spoofing DNS
