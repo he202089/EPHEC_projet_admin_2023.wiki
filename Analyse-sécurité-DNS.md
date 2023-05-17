@@ -16,8 +16,9 @@ Ils y a plusieurs type de vulnérabilités et de menaces comme : Attaques par d�
 
 **Attaques de déni de service distribuées (DDoS)** : similaire à une attaque DOS mais avec plusieurs machines souvent des machines infectées (Zombies). Le but est d’inonder de requête simultanées avec plusieurs machines sur un même serveur DNS. 
 
-**Attaques de spoofing DNS** : est une technique pour pour manipuler le système de noms de domaine afin de rediriger le trafic vers un serveur malveillant en falsifiant les informations de réponse DNS pour rediriger vers une adresse IP différente.  
-**Attaques par cache poisoning **: est une technique qui permet de falsifier les informations stockées dans le cache d'un serveur DNS. Cette attaque permet de rediriger le trafique vers une Ip ou un site web malveillant.  
+**Attaques de spoofing DNS** : est une technique pour pour manipuler le système de noms de domaine afin de rediriger le trafic vers un serveur malveillant en falsifiant les informations de réponse DNS pour rediriger vers une adresse IP différente. 
+ 
+**Attaques par cache poisoning**: est une technique qui permet de falsifier les informations stockées dans le cache d'un serveur DNS. Cette attaque permet de rediriger le trafique vers une Ip ou un site web malveillant.  
 
  
 
