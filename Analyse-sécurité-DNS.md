@@ -74,18 +74,42 @@ Risque d'interruption des opérations normales du serveur DNS  qui entraîne l'i
 **Risque élevé**:<br/>
 Attaques de déni de service distribuées (DDoS)<br/>
 Vulnérabilités du logiciel (bind 9)<br/>
-Vulnérabilités de l'OS<br/>
+
 
 **Risque moyen à élevé**:<br/>
 Attaques par déni de service (DoS)<br/>
 Attaques de reconnaissance<br/>
 
+
 **Risque moyen**:<br/>
 Attaques de spoofing DNS<br/>
 Attaques par cache poisoning<br/>
+Vulnérabilités de l'OS<br/>
 
 
 # Identifier les contre-mesures:
+
+**Dans le cadre de DDOS:**
+Isoler le trafic malveillant, en mettant en place des outils de filtrage qui détecte les attaques et bloque le trafic en fonction d'une adresse ip blacklisté ou d'un trafic anormal.
+
+Surveiller le trafic: Il existe des outils comme SolarWinds qui permettent de détecter et de prévenir les attaques DDoS en surveillantles journaux d'événements provenant de nombreuses sources, comme les pare-feu ou les routeurs.
+
+Mettre en place un DNS load balancing: ça permet répartir la charge entre plusieurs serveurs DNS, par exemple via DNS Round Robin.
+
+**Pour Vulnérabilités du logiciel (bind 9):**<br/>
+En mettant à jour régulièrement BIND9, en limitant l'accès au logiciel et ses fichiers de configuration à certains utilisateur (comme Root) et en limitant l'accès au fichier physique avec CHmod
+
+**Attaques par déni de service (DoS): **
+Similaire aux attaques DDOS
+
+**Attaques de reconnaissance:**
+Mise en place d'un pare-feu et filtrer le trafic non autorisé. Mettre en place des outils de monitoring réseaux qui permet de voir en direct ce qu'il se passe au niveau du réseaux. Mettre de l'authentification forte sur les serveur physique comme l'acces ssh par clé. Le serveur physique dans une salle sécurisé, pour éviter qu'un malandrin ou toute autres personnes mal attentionnée se connecte via un port console ou autre au serveur physique. 
+
+**Attaques par cache poisoning:**
+Mettre en place DNSSEC : ce protocole qui permet de nous garantir l'intégrité et l'authenticité des réponses DNS en utilisant des signatures numériques
+
+Vulnérabilités de l'OS:
+
 
 # Mettre en place les contre-mesures:
 
