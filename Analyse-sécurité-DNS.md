@@ -36,9 +36,9 @@ Ils y a plusieurs type de vulnérabilités et de menaces comme : Attaques par d�
 | **Attaques de déni de service distribuées (DDoS)** | _Moyenne à élevée_ | _Élevé_           | _élevé_          |   |
 | **Attaques de spoofing DNS**                       | _Faible à moyenne_ | _Élevé_           | _moyen_          |   |
 | **Attaques par cache poisoning**                   | _Faible à moyenne_ | _moyen à Élevé_   | _moyen_          |   |
-| **Vulnérabilités du logiciel**                     | _faible _          | _moyen à Élevé_   | _faible_         |   |
-| **Attaques de reconnaissance**                     | _Moyenne à élevée_ | _faible à moyen _ | _moyen à élevée_ |   |
-| **Vulnérabilités de l'OS**                         | _faible _          | _moyen à Élevé_   | _faible à moyen_ |   |
+| **Vulnérabilités du logiciel**                     | _faible_           | _moyen à Élevé_   | _faible_         |   |
+| **Attaques de reconnaissance**                     | _Moyenne à élevée_ | _faible à moyen_  | _moyen à élevée_   |   |
+| **Vulnérabilités de l'OS**                         | _faible_           | _moyen à Élevé_   | _faible à moyen_ |   |
 
 Attaques par déni de service (DoS) : 
 Le risque de rendre les serveurs DNS indisponibles, provoquant des interruptions de service pour les utilisateurs légitimes à cause d'un utilisateurs malveillants .
