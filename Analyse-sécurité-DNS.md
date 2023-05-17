@@ -69,14 +69,27 @@ Vulnérabilités de l'OS :
 Risque d'exploiter des vulnérabilités du système d'exploitation (OS) pour accéder au serveur DNS, compromettre leur sécurité et accéder à des informations sensibles.
 Risque d'interruption des opérations normales du serveur DNS  qui entraîne l'incapacité à fournir le service aux utilisateurs qui utilisent le service DNS .
 
-Attaques par déni de service (DoS)
-Attaques de spoofing DNS
-Attaques par cache poisoning
-Vulnérabilités de l'OS
-Vulnérabilités du logiciel (bind 9)
-# Classer les menaces en fonction du risque 
-# Identifier les contre-mesures
-# Mettre en place les contre-mesures
-# Documenter les risques résiduels
-# Assurer la maintenance (plan de suivi, monitoring, stratégies de réaction/mitigation, …)
+# Classer les menaces en fonction du risque
+
+**Risque élevé**:<br/>
+Attaques de déni de service distribuées (DDoS)<br/>
+Vulnérabilités du logiciel (bind 9)<br/>
+Vulnérabilités de l'OS<br/>
+
+**Risque moyen à élevé**:<br/>
+Attaques par déni de service (DoS)<br/>
+Attaques de reconnaissance<br/>
+
+**Risque moyen**:<br/>
+Attaques de spoofing DNS<br/>
+Attaques par cache poisoning<br/>
+
+
+# Identifier les contre-mesures:
+
+# Mettre en place les contre-mesures:
+
+# Documenter les risques résiduels:
+# Assurer la maintenance (plan de suivi, monitoring, stratégies de réaction/mitigation, …):
+
 
