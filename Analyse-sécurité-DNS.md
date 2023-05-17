@@ -29,7 +29,46 @@ Ils y a plusieurs type de vulnérabilités et de menaces comme : Attaques par d�
 **Vulnérabilités de l’OS** : Un système d’exploitation peuvent posséder des vulnérabilités de sécurités. Comme des erreurs de programmations au sein de l’os. Des failles d’authentification qui permettent à l’attaquant de se faire passer pour un user via une faille.  
 
 **Pour chaque menace, quels sont les risques associés ?** Risque = probabilité d’occurrence de la menace x impact de la menace :
-Attaques de déni de service distribuées (DDoS)
+
+| **_titre menaces _**                               | **_Probabilité_**  | **_Impact_**      | **_Risque_**     |   |
+|----------------------------------------------------|--------------------|-------------------|------------------|---|
+| **Attaques par déni de service (DoS) :**           | _Moyenne_          | _Élevé_           | _Moyen à élevé_  |   |
+| **Attaques de déni de service distribuées (DDoS)** | _Moyenne à élevée_ | _Élevé_           | _élevé_          |   |
+| **Attaques de spoofing DNS**                       | _Faible à moyenne_ | _Élevé_           | _moyen_          |   |
+| **Attaques par cache poisoning**                   | _Faible à moyenne_ | _moyen à Élevé_   | _moyen_          |   |
+| **Vulnérabilités du logiciel**                     | _faible _          | _moyen à Élevé_   | _faible_         |   |
+| **Attaques de reconnaissance**                     | _Moyenne à élevée_ | _faible à moyen _ | _moyen à élevée_ |   |
+| **Vulnérabilités de l'OS**                         | _faible _          | _moyen à Élevé_   | _faible à moyen_ |   |
+
+Attaques par déni de service (DoS) : 
+Le risque de rendre les serveurs DNS indisponibles, provoquant des interruptions de service pour les utilisateurs légitimes à cause d'un utilisateurs malveillants .
+Risque de perturbation des activités, de perte de productivité et de réputation. 
+
+Attaques par déni de service distribué (DDoS) : 
+Le risque de surcharger le serveur DNS avec trop de trafic, rendant ainsi le serveur inaccessible aux bons utilisateurs à cause d'utilisateurs malveillants.
+Le risque d'interruption des services Internet, de perte de revenus et d'atteinte à la réputation de l'entreprise. 
+
+Attaques de spoofing DNS : 
+Le risque de rediriger les utilisateurs vers des sites Web malveillants, les exposant à des attaques de phishing ou à des logiciels malveillants.
+Le risque de voler des informations sensibles, telles que les informations d'identification des utilisateurs, compromettant ainsi la confidentialité et l'équilibre des données. 
+
+Attaques par cache poisoning : 
+Le risque est de donner aux utilisateurs des fausses informations qui pourrait les conduire à accéder a un mauvais site Web ou à révéler des informations sensibles.
+Le risque de compromettre la confiance des utilisateurs dans l'exactitude des informations fournies par les serveurs DNS si. 
+
+Vulnérabilité logicielle (Bind 9)
+: 
+Les vulnérabilités connues peuvent être utilisées pour accéder à un serveur DNS, compromettre sa sécurité et obtenir des informations sensibles.
+Le risque de Down le serveur DNS, ce qui peut entraîner la non utilisation par les utilisateurs .
+
+Attaques de reconnaissance :
+Le risque de fournir aux possibles attaquants des informations sur des vulnérabilités du réseau, du service et du serveur DNS facilite la préparation d'attaques plus ciblées.
+Risque de compromettre la confidentialité et l'intégrité des informations stockées sur les serveurs DNS certaines de ses informations peuvent porter atteinte à l'entreprise ou sa réputation.
+
+Vulnérabilités de l'OS :
+Risque d'exploiter des vulnérabilités du système d'exploitation (OS) pour accéder au serveur DNS, compromettre leur sécurité et accéder à des informations sensibles.
+Risque d'interruption des opérations normales du serveur DNS  qui entraîne l'incapacité à fournir le service aux utilisateurs qui utilisent le service DNS .
+
 Attaques par déni de service (DoS)
 Attaques de spoofing DNS
 Attaques par cache poisoning
