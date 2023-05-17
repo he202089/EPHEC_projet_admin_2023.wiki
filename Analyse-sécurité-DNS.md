@@ -30,7 +30,7 @@ Ils y a plusieurs type de vulnérabilités et de menaces comme : Attaques par d�
 
 **Pour chaque menace, quels sont les risques associés ?** Risque = probabilité d’occurrence de la menace x impact de la menace :
 
-| **_titre menaces _**                               | **_Probabilité_**  | **_Impact_**      | **_Risque_**     |   |
+| **_titre menaces_**                               | **_Probabilité_**  | **_Impact_**      | **_Risque_**     |   |
 |----------------------------------------------------|--------------------|-------------------|------------------|---|
 | **Attaques par déni de service (DoS) :**           | _Moyenne_          | _Élevé_           | _Moyen à élevé_  |   |
 | **Attaques de déni de service distribuées (DDoS)** | _Moyenne à élevée_ | _Élevé_           | _élevé_          |   |
