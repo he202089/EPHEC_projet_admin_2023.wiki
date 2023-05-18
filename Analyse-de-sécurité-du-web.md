@@ -79,10 +79,12 @@ Voici quelques exemples de contre-mesures pour chaque menace :
 <tr> <td>attaque DDOS </td> <td>moyenne</td><td>fort</td><td> moyenne</td><td>bien configurer le service DNS et le serveur;mettre en place un pare-feux;la séparation de la charge...</td> </tr>
 <tr> <td>attaque XSS </td> <td>moyenne</td><td>fort</td><td> moyenne</td><td>Filtrer et valider les entrées utilisateur ;Utiliser les en-têtes HTTP appropriés (ex:Security Policy (CSP) et X-XSS-Protection);Utiliser des tokens anti-CSRF</td> </tr>
 </table>
+
 Remarque: les attaques(menaces) sont infinies, à chaque fois de nouvelles attaques sont découvertes et utilisées...
 
 
 **Quelles contre-mesures seront concrètement implémentées dans le projet?**
+
 Pour notre projet on a mis en place les mesures suivantes:
 * Disponibilité du site web en HTTPS avec un certificat qu'on va renouveler à un intervalle de temps régulier.
 * Redirection vers le protocole HTTPS même si on tape dans l'URL juste HTTP
