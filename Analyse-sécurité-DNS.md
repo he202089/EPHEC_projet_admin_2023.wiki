@@ -135,7 +135,7 @@ Il prévient en cas de problèmes dns comme une indisponibilité ou un changemen
 Il aide et prévient dans la détection de vulnérabilité dns comme un dns mal protégé en effectuant des tests. 
 Il préviens en cas de traffic suspect ou anormal comme du ddos. 
 
-Néanmoins, cette solution à un cout important entre 199.99(basic) $499.99(buisiness)/an pour un usage entreprise je mets ci-joint un tableau comparatif des différents plans.
+Néanmoins, cette solution à un cout important entre 199.99(basic) $499.99(buisiness)/an pour un usage entreprise je mets ci-joint un tableau comparatif des différents plans.<br/>
 <img width="519" alt="image" src="https://github.com/Amauryeen/EPHEC_projet_admin_2023/assets/64141240/406fc341-326f-4815-97a5-a10e65d46ae1">
 
 
