@@ -126,6 +126,16 @@ Ensuite on va activer dans les fichiers named.conf.option de bind 9 l'option  dn
 **Mettre en place un pare-feu** comme UFW et laisser les port 53 en (udp et tcp) ouvert uniquement.  Dans le cadre de docker, il faut exposer le port 53 vers la machine hôte via expose en tcp et udp également. 
 
 # Documenter les risques résiduels:
+
+
 # Assurer la maintenance (plan de suivi, monitoring, stratégies de réaction/mitigation, …):
+
+Pour suivre les modifications et la disponibilités, être notifier en cas de problème. Le mieux est d'utiliser **sucuri**. Il permet de connaitre  **disponibilité** du site web en donnant des statistiques depuis les 4 coins du monde. Vous recevrez une **alerte via sms,mail,appel vocal** en cas d'indisponibilité ou de temps de réponse trop lent. 
+Il prévient en cas de problèmes dns comme une indisponibilité ou un changement d'enregistrement comme pour le web via **sms,mail,appel vocal** 
+Il aide et prévient dans la détection de vulnérabilité dns comme un dns mal protégé en effectuant des tests. 
+Il préviens en cas de traffic suspect ou anormal comme du ddos. 
+
+Néanmoins, cette solution à un cout important entre 199.99(basic) $499.99(buisiness)/an pour un usage entreprise je mets ci-joint un tableau comparatif des différents plans.
+<img width="519" alt="image" src="https://github.com/Amauryeen/EPHEC_projet_admin_2023/assets/64141240/406fc341-326f-4815-97a5-a10e65d46ae1">
 
 
