@@ -1,4 +1,6 @@
 ## Quels sont les biens à protéger? 
+Dans notre cas, il y a le soa interne, externe et le resolver mais pas seulement. 
+
 **Les zones de DNS** : zones de DNS contiennent des enregistrements DNS, associant des noms de domaine à des adresses IP.
 
 **Les configurations de serveur**: La configuration du serveur contient des informations sur la configuration et l'utilisation des serveurs DNS.
@@ -6,6 +8,8 @@
 **Les informations d'identification**:  Les informations d'identification permettent de se connecter au serveur qui contient le dns et faire d'éventuelle modification.
 
 **Les enregistrements DNS**: Les enregistrements DNS contiennent des informations sur les noms de domaine, les adresses IP et les enregistrements de messagerie.
+
+**La réputation de l'entreprise**: Le dns est un des principal élément d'une entreprise sur internet. SI le client se rend compte de qu'il sont piègé du à une attaque comme du spoofing ou que le site est indisponible pour ddos. Le client va retenir que la société n'est pas fiable. En cas de spoofing, si le site est redirigé sur un site web ressemblantn un hameçonnage (fishing) peut être mis en place 
 
 
 # Quelles sont leurs vulnérabilités et les menaces qui en découlent?
