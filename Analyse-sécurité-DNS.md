@@ -130,6 +130,10 @@ Ensuite on va activer dans les fichiers named.conf.option de bind 9 l'option  dn
 **Mettre en place un pare-feu** comme UFW et laisser les port 53 en (udp et tcp) ouvert uniquement.  Dans le cadre de docker, il faut exposer le port 53 vers la machine hôte via expose en tcp et udp également. 
 
 # Documenter les risques résiduels:
+Dans les risques résiduels, il y a des risques où nous avons pas de pouvoir actuellement de les contrer. <br/>
+Par exemple: **Les pannes physique de la machine**, en cas de panne physique comme nous avons pas de redondance (ex: pour limiter les couts). Le serveur/ service DNS qu'il soit interne ou externe hébergé sur cette machine physique serait impacté avec pour conséquence une indisponibilité. <br/>
+**Les pannes de connexion internet**: Pour le soa externe et le resolver en cas de perte de connexion internet du au FAI ces services seront indisponible. <br/>
+Un changement d'ip externe inattendu par le FAI rendrait le soa externe ainsi que le resolver indisponible car la délégation redirige vers l'ip externe de notre server. <br/> 
 
 
 # Assurer la maintenance (plan de suivi, monitoring, stratégies de réaction/mitigation, …):
