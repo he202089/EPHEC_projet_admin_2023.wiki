@@ -112,7 +112,7 @@ Mise en place d'un pare-feu et filtrer le trafic non autorisé. Mettre en place 
 **Attaques par cache poisoning:**
 Mettre en place DNSSEC : ce protocole qui permet de nous garantir l'intégrité et l'authenticité des réponses DNS en utilisant des signatures numériques
 
-**Vulnérabilités de l'OS:**
+**Vulnérabilités de l'OS:**: Pour ce type de vulnérabilité; Il faut mettre en place un firewall pour limiter l'acces au port dans ce cas si juste rajouter le SSH pour un acces distant. Mettre à jour l'os et les drivers, pour combler les Vulnérabilités de sécurité, noyau, pilotes, ... Mettre à jour les logiciel tiers, nottament ceux intégré à l'os.
 
 
 # Mettre en place les contre-mesures:
