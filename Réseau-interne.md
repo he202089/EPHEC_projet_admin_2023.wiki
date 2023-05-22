@@ -28,7 +28,7 @@ Plus précisément, la commande `apt -y update` met à jour les index de paquets
 <br>
 Dans le Dockerfile on utilise la clause `FROM XXX:latest` ce qui permet lors d'un `docker-compose build` d'aller chercher la dernière image disponible.
 <br>
-On peut aussi mettre les commandes de la mise à jour (apt -y update , apt upgrade <nom_du_paquet>) après l'exécution de la commande `docker exec -ti  nom_du_conteneur /bin/bash` ce qui permet d'éviter de mettre les commandes dans les Dockerfiles et de tester la mise à jour tant que le conteneur est lancé.
+On peut aussi mettre les commandes de la mise à jour (apt -y update , apt upgrade <nom_du_paquet>) après l'exécution de la commande `docker exec -ti  nom_du_conteneur /bin/bash` ce qui permet d'éviter de mettre les commandes dans les Dockerfiles et de tester la mise à jour tant que le conteneur est lancé. Il est important de mettre les services à jour individuellement et d'éviter au maximum un bête "apt upgrade" sans nom de paquet.
 
 
 # Comment trouver  de l'information pour le troubleshooter en cas de dysfonctionnement?
