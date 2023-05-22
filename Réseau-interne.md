@@ -22,6 +22,9 @@ Le serveur web interne. Il fonctionne sous apache2 avec une couche de php afin d
 Il est possible d'ajouter de nouveaux utilisateurs, afin qu'ils puissent accéder à leur boite mail. Pour ce faire, il suffit de se rendre sur le conteneur du serveur mail et d'y utiliser la commande `adduser`. Il faut, bien entendu, penser à définir un mot de passe à l'utilisateur avec `passwd`.
 <br>(De même si un employé quitte l'entreprise on doit supprimer ses données d'authentification pour lui empêcher par exemple d'envoyer des spams avec l'adresse email de l'entreprise)
 
+# Comment gérer un nouveau site web?
+Dans l'exemple ou un nouveau site web est ajouté, il y a plusieurs choses à faire. La première est de définir dans le fichier de zone une entrée pour ce nouveau site web, afin que le SOA puisse le résoudre. Ensuite, il faut configurer Apache via un hôte virtuel de telle sorte qu'il soit en lien avec l'entrée dans le fichier de zone du SOA.
+
 # En ce qui concerne les mises à jour
 Pour les Dockerfiles (de client_1, client_2, mail et web)  on ajoute la commande `RUN apt -y update` qui permet de mettre à jour les paquets disponibles dans les sources de l'APT (Advanced Packaging Tool) du système d'exploitation utilisé dans l'image Docker (dans notre cas ubuntu).
 Plus précisément, la commande `apt -y update` met à jour les index de paquets disponibles dans les sources de l'APT, qui sont stockés dans la base de données locale du système. Elle récupère les informations de version et de dépendances des paquets disponibles dans les sources et les stocke localement pour une utilisation ultérieure.
