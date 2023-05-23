@@ -14,6 +14,7 @@
 
 # Documentations
   * [Réseau interne](https://github.com/Amauryeen/EPHEC_projet_admin_2023/wiki/R%C3%A9seau-interne) 
+  * [Réseau Externe](https://github.com/Amauryeen/EPHEC_projet_admin_2023/wiki/doc-externe)
 
 # Analyses de sécurité
   * [Analyse de sécurité du VPS](https://github.com/Amauryeen/EPHEC_projet_admin_2023/wiki/Analyse-de-s%C3%A9curit%C3%A9-du-VPS)
