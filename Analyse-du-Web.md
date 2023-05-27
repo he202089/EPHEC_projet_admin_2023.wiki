@@ -63,7 +63,7 @@ Le nom "Caddy" fait référence à la fois à une aide pour les tâches fastidie
 •	Tomcat - "Tomcat est un [serveur HTTP](https://fr.wikipedia.org/wiki/Serveur_HTTP) à part entière(https://fr.wikipedia.org/wiki/Apache_Tomcat#cite_note-javaword2008-6). De plus, il gère les [servlets](https://fr.wikipedia.org/wiki/Servlet) et les [JSP](https://fr.wikipedia.org/wiki/JavaServer_Pages) (par un compilateur Jasper compilant les pages JSP pour en faire des servlets). Tomcat a été écrit en [langage Java](https://fr.wikipedia.org/wiki/Java_(langage)). Il peut donc s'exécuter via la [machine virtuelle Java](https://fr.wikipedia.org/wiki/Machine_virtuelle_Java) sur n'importe quel [système d'exploitation](https://fr.wikipedia.org/wiki/Syst%C3%A8me_d%27exploitation) la supportant."[6]
 
 ## 4.3. Comparatif des logiciels serveurs web
-[1]
+[7]
 <table>
     <thead>
         <tr>
@@ -87,7 +87,7 @@ Le nom "Caddy" fait référence à la fois à une aide pour les tâches fastidie
             <td>non </td>
             <td>non </td>
             <td>oui </td>
-            <td>07/03/23 </td>
+            <td>07/04/23 </td>
         </tr>
         <tr>
             <td>Nginx </td>
@@ -98,7 +98,7 @@ Le nom "Caddy" fait référence à la fois à une aide pour les tâches fastidie
             <td>non </td>
             <td>oui </td>
             <td>oui </td>
-            <td>13/12/22 </td>
+            <td>23/05/23 </td>
         </tr>
         <tr>
             <td>Lighthttps  </td>
@@ -109,7 +109,7 @@ Le nom "Caddy" fait référence à la fois à une aide pour les tâches fastidie
             <td>non </td>
             <td>non </td>
             <td>oui </td>
-            <td>10/02/23 </td>
+            <td>10/05/23 </td>
         </tr>
         <tr>
             <td>Caddy </td>
@@ -120,7 +120,7 @@ Le nom "Caddy" fait référence à la fois à une aide pour les tâches fastidie
             <td>oui </td>
             <td>oui </td> 
             <td>oui </td>
-            <td>28/02/22 </td>
+            <td>25/04/22 </td>
         </tr>
         <tr>
             <td>Cherokee  </td>
@@ -142,22 +142,40 @@ Le nom "Caddy" fait référence à la fois à une aide pour les tâches fastidie
             <td>/ </td>
             <td>/ </td>
             <td>oui </td>
-            <td>24/02/23</td>
+            <td>09/05/23</td>
         </tr>
 </table>
 <br>
 /=Ce n'est pas connu  
 
--"Le serveur web open source le plus compatible avec PHP est Apache HTTP Server. Apache est un serveur web populaire et stable, qui a une longue histoire de prise en charge de PHP. Il est compatible avec toutes les versions de PHP et offre une grande flexibilité et une grande personnalisation grâce à des modules tiers."[2]
+* "Les serveurs Web open source Apache et NGINX diffèrent essentiellement par la façon dont ils traitent les demandes Client entrantes (requêtes). Alors qu’Apache est basé sur une architecture orientée sur les processus, la gestion des connexions NGINX repose sur un algorithme de traitement basé sur les évènements. Ceci permet de traiter les demandes de manière à économiser les ressources, même si elles sont reçues simultanément d’un grand nombre de connexions. Ceci est annoncé, entre autres, par les développeurs de NGINX, comme un avantage majeur par rapport au serveur HTTP Apache. Cependant, à partir de la version 2.4, le programme offre également la possibilité d’implémenter des évènements. Les différences se situent donc dans les détails.[8]
 
-- "Nginx est souvent considéré comme plus adapté à une utilisation avec Docker en raison de sa légèreté et de sa conception modulaire.
-En effet, Nginx est conçu pour être facilement extensible grâce à ses modules, ce qui permet aux développeurs de personnaliser le serveur web en fonction de leurs besoins spécifiques. De plus, Nginx utilise moins de ressources système que Apache, ce qui peut être bénéfique dans un environnement Docker où les ressources peuvent être limitées." [3]
+* L’architecture événementielle de NGINX, d’autre part, permet d’obtenir la simultanéité sans avoir besoin d’un processus ou d’un Thread supplémentaire pour chaque nouvelle connexion. Un seul processus NGINX peut gérer simultanément des milliers de connexions HTTP. Ceci est réalisé par un mécanisme de boucle, appelé Event-loop (boucle d‘événement). Ceci permet aux demandes Client d’être traitées de manière asynchrone au sein d’un même thread.[8]
 
--"En général, Apache est un choix populaire pour les sites web dynamiques, car il offre une grande flexibilité grâce à ses modules tiers et sa prise en charge complète de PHP. Apache est également utilisé depuis longtemps pour les applications web dynamiques, ce qui signifie qu'il existe une grande communauté de développeurs et une documentation abondante pour résoudre les problèmes courants. Cependant, Nginx est de plus en plus populaire pour les sites web dynamiques en raison de sa rapidité et de sa légèreté. Nginx est conçu pour gérer de grandes quantités de trafic, ce qui en fait un choix solide pour les sites web à forte charge. De plus, Nginx est souvent utilisé en combinaison avec Apache, agissant en tant que proxy inverse pour améliorer les performances et la sécurité du serveur."[4]
+* Contrairement au serveur Web Apache, où le nombre de processus actifs ou de Threads ne peut être limité que par des valeurs minimales et maximales, NGINX offre un modèle de processus prévisible qui est parfaitement adapté au matériel. Ceci inclut un processus maître, l’assistant traite le Cache-loader, le gestionnaire de cache, ainsi qu’un certain nombre de processus Worker qui sont définis précisément via la configuration, et ajustés au nombre de cœurs de processeur.[8]
 
--"Les deux serveurs web open source, Apache et Nginx, sont bien adaptés pour héberger des sites web statiques avec HTML/CSS. Cependant, Nginx est souvent considéré comme une option plus appropriée pour les sites web statiques en raison de sa conception légère et de sa capacité à gérer de grandes quantités de trafic."[5]
+* Ces deux serveurs Web permettent de livrer des pages Web dynamiques. Mais tandis qu’Apache utilise des modules pour interpréter et exécuter le code lui-même, NGINX sous-traite cette étape à un serveur d’application externe.[8]
 
-[6]La chaîne Youtube de CyberPanel a fait une comaraison entre Apache et Nginx avec 4 scénarios de test en utilisant le protocole HTTPS:
+* "NGINX – prononcé comme « Engine X » – est l’un des serveurs les plus fiables en termes d’évolutivité et de vitesse. Il s’agit également de l’un des serveurs web dont la croissance est la plus rapide du secteur, puisqu’il a atteint la deuxième place en termes de parts de marché.[9]
+
+* Tout comme Apache, NGINX est un logiciel libre et gratuit.
+NGINX est particulièrement populaire en raison de sa capacité à croître et à augmenter le trafic, tout en étant facile à faire évoluer sur un matériel minimal. De plus, il est excellent pour servir rapidement les fichiers statiques.[9]
+
+* L’inconvénient de l’architecture orientée processus est qu’Apache doit créer de nombreux processus lorsqu’il traite un grand nombre de demandes. Cela peut entraîner une forte consommation de ressources, provoquant des problèmes de serveur tels qu’un chargement lent des pages Web et des pannes de site.[9]
+* L’architecture événementielle de NGINX permet de répartir efficacement les demandes des clients entre les processus de travail, ce qui rend ce serveur web plus performant qu’Apache en termes d’évolutivité.[9]
+
+* Étant donné que NGINX peut traiter des milliers de requêtes sans difficulté, même sur des systèmes de faible puissance, ce serveur web convient aux sites web à fort trafic, tels que les moteurs de recherche, les sites de commerce électronique et les services de stockage en nuage. En outre, de nombreux réseaux de diffusion de contenu (CDN) populaires comme MaxCDN et Cloudflare utilisent également NGINX pour la diffusion de contenu." 
+Lorsqu’il s’agit de servir du contenu statique, NGINX est plus rapide qu’Apache car il met en cache les fichiers statiques pour les rendre disponibles dès qu’ils sont demandés.[9]
+
+* Contrairement à Apache, NGINX ne prend pas en charge la configuration au niveau du répertoire. Bien que cela puisse sembler être un inconvénient, cela joue en faveur de ses utilisateurs car cela permet d’augmenter les performances du site.[9]
+
+* NGINX sécurise votre serveur en n’autorisant aucune configuration supplémentaire, car seule une personne disposant de l’autorisation de root peut modifier les paramètres de votre serveur et de votre site.[9]
+
+* NGINX offre également plusieurs contrôles de sécurité prêts à l’emploi. L’un d’entre eux est la limitation du taux, qui réduit le taux de requête entrant à une valeur typique pour les clients réels, et aide à protéger votre serveur contre les attaques DDoS.[9]
+
+* La limitation du débit de NGINX est également utilisée pour protéger les serveurs d’applications en amont contre un trop grand nombre de demandes d’utilisateurs à la fois.[9]
+
+[10]La chaîne Youtube de CyberPanel a fait une comaraison entre Apache et Nginx avec 4 scénarios de test en utilisant le protocole HTTPS:
 <br>
 1) Un petit fichier statique
 
@@ -236,7 +254,8 @@ En effet, Nginx est conçu pour être facilement extensible grâce à ses module
 # 6.Conclusion:
 
 <br>
--C’est difficile de choisir entre Apache et Nginx mais on peut utiliser Nginx dans notre projet puisqu’il est plus adapté pour être utilisé dans un environnement Docker et comme serveur pour les sites statiques et de plus en plus populaire pour les sites dynamiques.En plus Nginx consomme moins de ressources ce qui est bien pour le développement durable.
+
+* C’est difficile de choisir entre Apache et Nginx mais on peut utiliser Nginx dans notre projet puisqu’il est plus adapté pour être utilisé  comme serveur pour les sites statiques et de plus en plus populaire pour les sites dynamiques.En plus Nginx consomme moins de ressources ce qui est bien pour le développement durable.
 
 <br>
 
@@ -245,21 +264,26 @@ En effet, Nginx est conçu pour être facilement extensible grâce à ses module
 Remarque: chatGPT  peut permettre de trouver des pistes pour les réflexions et c'était juste un point de départ.
 <br>
 [1] : site d'Apache, https://httpd.apache.org/ , consulté le 27/05/2023
+<br>
 [2] : Wikipedia, https://fr.wikipedia.org/wiki/NGINX , consulté le 27/05/2023
+<br>
 [3] : site de lighttpd, https://www.lighttpd.net/ , consulté le 27/05/2023
+<br>
 [4] : Wikipedia, https://en.wikipedia.org/wiki/Caddy_(web_server) , consulté le 27/05/2023
+<br>
 [5] : site de Cherokee, http://cherokee-project.com/doc/basics_why_cherokee.html , consulté le 27/05/2023
+<br>
 [6] : Wikipedia, https://fr.wikipedia.org/wiki/Apache_Tomcat , consulté le 27/05/2023
-[1] : Wikipedia, https://en.wikipedia.org/wiki/Comparison_of_web_server_software, consulté le 07/03/23
 <br>
-[2] :chatGPT ( prompt : quel est le serveur web open source le plus compatible avec PHP ?),consulté le 07/03/23
+[7] : Wikipedia, https://en.wikipedia.org/wiki/Comparison_of_web_server_software, consulté le 27/05/2023
 <br>
-[3] : chatGPT ( prompt :qui est le plus compatible avec un environnement docker apache HTTP Server ou nginx?),consulté le 07/03/23
+[8] : site de IONOS, https://www.ionos.fr/digitalguide/serveur/know-how/nginx-vs-apache/ , publié le 03/03/2023, consulté le 27/05/2023
 <br>
-[4] : chatGPT ( prompt :quel serveur web est plus adapté à un site web dynamique Apache ou nginx?),consulté le 07/03/23
+[9] : site de Cherokee, https://www.hostinger.fr/tutoriels/apache-vs-nginx#NGINX_vs_Apache_-_Apercu_general , publié le 09/03/2023, consulté le 27/05/2023
 <br>
-[5] : chatGPT ( prompt :quel serveur web est plus adapté à un site web statique avec HTML/CSS Apache ou nginx?),consulté le 07/03/23
-[6]: chaîne Youtube CyberPanel, https://www.youtube.com/watch?v=3YRJLKkK7Hc , vidéo publiée le 21/03/22 , consulté le 07/03/23
+[10]: chaîne Youtube CyberPanel, https://www.youtube.com/watch?v=3YRJLKkK7Hc , vidéo publiée le 21/03/22 , consulté le 07/03/23
+
+
 
 ***
 > Analyse rédigée par JEBBARI Mounir.
