@@ -22,7 +22,8 @@ Pour répondre aux besoins identifiés plus haut, il faudra mettre en place les 
 ## 3.1.  Schéma d'architecture de la solution
 On a deux possibilités : soit mettre les 3 sites dans un même serveur soit les mettre dans des serveurs différents.
 Pour notre cas le deuxième choix est le plus approprié car l’ERP ne doit pas être accessible depuis internet donc on ne va pas le mettre dans la DMZ, donc on va mettre les deux sites [www.woodytoys.be](http://www.woodytoys.be/) et [b2b.woodytoys.be](http://b2b.woodytoys.be/)  dans la DMZ et l’ERP dans la « Trusted zone »comme ça il sera accessible uniquement en interne.
-On a choisi de mettre les deux sites web www.woodytoys.be et b2b.woodytoys.be dans deux serveurs distincts (si un serveur a une panne ,on aura un seul site qui n'est pas accessible au lieu de deux sites qui ne sont pas accessibles) ( et aussi pour séparer la charge de travail),(le plus approprié c'est d'avoir des serveurs de backup en plus)
+
+C'est mieux de mettre les deux sites web www.woodytoys.be et b2b.woodytoys.be dans deux serveurs distincts (si un serveur a une panne ,on aura un seul site qui n'est pas accessible au lieu de deux sites qui ne sont pas accessibles) ( et aussi pour séparer la charge de travail),(le plus approprié c'est d'avoir des serveurs de backup en plus) MAIS par simplification et pour mettre en pratique le virtual hosting on a mis les deux sites web dans un même serveur.
 
 ## 3.2.  Schéma d'architecture de la solution
 <details>
@@ -46,17 +47,20 @@ On a choisi de mettre les deux sites web www.woodytoys.be et b2b.woodytoys.be da
 ## 4.2. Identification de candidats
 Il existe plusieurs serveur web  open source :
 <br>
-•	Apache HTTP Server - l'un des serveurs web open source les plus populaires et largement utilisés dans le monde. Il est maintenu par la fondation Apache et est compatible avec une variété de systèmes d'exploitation, y compris Linux, UNIX, Windows et macOS
+•	Apache HTTP Server - "Le projet Apache HTTP Server est un effort visant à développer et à maintenir un serveur HTTP open-source pour les systèmes d'exploitation modernes, y compris UNIX et Windows. L'objectif de ce projet est de fournir un serveur sécurisé, efficace et extensible qui offre des services HTTP en phase avec les normes HTTP actuelles.
+
+Le serveur HTTP Apache ("httpd") a été lancé en 1995 et est le serveur web le plus populaire sur Internet depuis avril 1996. Il a fêté son 25e anniversaire en tant que projet en février 2020."[1]
 <br>
-•	Nginx - un serveur web open source léger, rapide et performant. Il est couramment utilisé pour les sites web à forte demande et est compatible avec les principaux systèmes d'exploitation.
+•	Nginx - "NGINX Open Source ou NGINX (prononcé [ˌɛndʒɪnˈɛks] et également orthographié Nginx ou nginx) est un logiciel libre de serveur Web (ou HTTP) ainsi qu'un proxy inverse écrit par Igor Sysoev, dont le développement a débuté en 2002 pour les besoins d'un site russe à très fort trafic (Rambler). La documentation est disponible dans plusieurs langues. C'est depuis avril 2019, le serveur web le plus utilisé au monde d'après Netcraft, ou le deuxième serveur le plus utilisé d'après W3techs. "[2]
 <br>
-•	Lighttpd - un serveur web open source rapide, léger et performant, adapté aux sites web à forte demande. Il est compatible avec une variété de systèmes d'exploitation, y compris Linux, UNIX, macOS et Windows.
+•	Lighttpd - "lighttpd (prononcé /lighty/) est un serveur web sécurisé, rapide, conforme et très flexible qui a été optimisé pour les environnements à haute performance. lighttpd utilise efficacement la mémoire et le processeur et utilise moins de ressources que d'autres serveurs web populaires. Son ensemble de fonctionnalités avancées (FastCGI, CGI, Auth, Output-Compression, URL-Rewriting et bien plus encore) font de lighttpd le serveur web idéal pour tous les systèmes, petits et grands. lighttpd est publié sous la licence Open Source BSD révisée."[3]
 <br>
-•	Caddy - un serveur web open source facile à utiliser et flexible, offrant une configuration automatique et une sécurité avancée. Il est compatible avec une variété de systèmes d'exploitation, y compris Linux, UNIX, macOS et Windows.
+•	Caddy - "Le serveur web Caddy est un serveur web extensible, multiplateforme, open-source écrit en Go.
+Le nom "Caddy" fait référence à la fois à une aide pour les tâches fastidieuses, et à une manière d'organiser de multiples parties en un système simplifié. A la base, Caddy est une plateforme extensible pour déployer des services de longue durée ("apps") en utilisant une configuration unique et unifiée qui peut être mise à jour en ligne avec une API REST. Les distributions officielles de Caddy sont livrées avec un ensemble de modules standards qui incluent le serveur HTTP, l'automatisation TLS, et les apps PKI. Il est surtout connu pour ses fonctionnalités HTTPS automatiques."[4]
 <br>
-•	Cherokee - un serveur web open source rapide, léger et facile à configurer. Il est compatible avec une variété de systèmes d'exploitation, y compris Linux, UNIX, macOS et Windows.
+•	Cherokee - "Cherokee est un serveur web très performant. Il est très rapide, flexible et facile à configurer. Il prend en charge les technologies les plus répandues aujourd'hui : FastCGI, SCGI, PHP, CGI, SSI, connexions cryptées TLS et SSL, hôtes virtuels, authentification, encodage à la volée, équilibrage de charge, fichiers journaux compatibles avec Apache, équilibreur de base de données, mises à jour et mises à niveau sans interruption, proxy HTTP inversé, et bien plus encore."[5]
 <br>
-•	Tomcat - un serveur web open source pour Java qui est rapide et facile à utiliser. Il est compatible avec une variété de systèmes d'exploitation, y compris Linux, UNIX, macOS et Windows.
+•	Tomcat - "Tomcat est un [serveur HTTP](https://fr.wikipedia.org/wiki/Serveur_HTTP) à part entière(https://fr.wikipedia.org/wiki/Apache_Tomcat#cite_note-javaword2008-6). De plus, il gère les [servlets](https://fr.wikipedia.org/wiki/Servlet) et les [JSP](https://fr.wikipedia.org/wiki/JavaServer_Pages) (par un compilateur Jasper compilant les pages JSP pour en faire des servlets). Tomcat a été écrit en [langage Java](https://fr.wikipedia.org/wiki/Java_(langage)). Il peut donc s'exécuter via la [machine virtuelle Java](https://fr.wikipedia.org/wiki/Machine_virtuelle_Java) sur n'importe quel [système d'exploitation](https://fr.wikipedia.org/wiki/Syst%C3%A8me_d%27exploitation) la supportant."[6]
 
 ## 4.3. Comparatif des logiciels serveurs web
 [1]
@@ -240,6 +244,12 @@ En effet, Nginx est conçu pour être facilement extensible grâce à ses module
 # 7. Bibliographie
 Remarque: chatGPT  peut permettre de trouver des pistes pour les réflexions et c'était juste un point de départ.
 <br>
+[1] : site d'Apache, https://httpd.apache.org/ , consulté le 27/05/2023
+[2] : Wikipedia, https://fr.wikipedia.org/wiki/NGINX , consulté le 27/05/2023
+[3] : site de lighttpd, https://www.lighttpd.net/ , consulté le 27/05/2023
+[4] : Wikipedia, https://en.wikipedia.org/wiki/Caddy_(web_server) , consulté le 27/05/2023
+[5] : site de Cherokee, http://cherokee-project.com/doc/basics_why_cherokee.html , consulté le 27/05/2023
+[6] : Wikipedia, https://fr.wikipedia.org/wiki/Apache_Tomcat , consulté le 27/05/2023
 [1] : Wikipedia, https://en.wikipedia.org/wiki/Comparison_of_web_server_software, consulté le 07/03/23
 <br>
 [2] :chatGPT ( prompt : quel est le serveur web open source le plus compatible avec PHP ?),consulté le 07/03/23
