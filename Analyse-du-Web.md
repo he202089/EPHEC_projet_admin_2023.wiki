@@ -262,7 +262,6 @@ Lorsqu’il s’agit de servir du contenu statique, NGINX est plus rapide qu’A
 
 
 # 7. Bibliographie
-Remarque: chatGPT  peut permettre de trouver des pistes pour les réflexions et c'était juste un point de départ.
 <br>
 [1] : site d'Apache, https://httpd.apache.org/ , consulté le 27/05/2023
 <br>
