@@ -12,7 +12,7 @@ Le site vitrine([www.woodytoys.be](http://www.woodytoys.be/)) est un site statiq
 # 2.Identification des besoins techniques
 Pour répondre aux besoins identifiés plus haut, il faudra mettre en place les éléments techniques suivants : 
 <br>
- -Trois serveurs web qui contiendront les pages web de nos 3 sites.
+ -Des serveurs web qui contiendront les pages web de nos 3 sites.
 <br>
  -Une base de données
 <br>
@@ -29,7 +29,7 @@ C'est mieux de mettre les deux sites web www.woodytoys.be et b2b.woodytoys.be da
 <details>
 <summary>Schéma d'architecture</summary>
 <br>
-<img src="https://user-images.githubusercontent.com/32741920/225356804-6695f7f9-5104-4ab7-a08d-2849d8e6fd77.png">
+<img src="https://github.com/Amauryeen/EPHEC_projet_admin_2023/assets/114408499/550097d3-2fc7-493d-9e38-db598ca0a1ca">
 </details>
 
 # 4. Sélection du logiciel serveur web
@@ -271,7 +271,7 @@ Remarque: chatGPT  peut permettre de trouver des pistes pour les réflexions et 
 <br>
 [4] : Wikipedia, https://en.wikipedia.org/wiki/Caddy_(web_server) , consulté le 27/05/2023
 <br>
-[5] : site de Cherokee, http://cherokee-project.com/doc/basics_why_cherokee.html , consulté le 27/05/2023
+[5] : site de Cherokee, http://cherokee-project.com/doc/basics_why_cherokee.html, consulté le 27/05/2023
 <br>
 [6] : Wikipedia, https://fr.wikipedia.org/wiki/Apache_Tomcat , consulté le 27/05/2023
 <br>
