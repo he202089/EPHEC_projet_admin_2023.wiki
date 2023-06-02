@@ -75,9 +75,9 @@ l2-1.ephec-ti.be.  IN NS ns.l2-1.ephec-ti.be.
 ns.l2-1.ephec-ti.be. IN A `nouvelle @IP`
 * S'il y a un changement dans le fichier de zone de `l2-1.ephec-ti.be`, il faut incrémenter le 'serial' et il faut générer des nouvelles clés ZSK(`dnssec-keygen -a <ALGORITHM> -b <BITS> -n ZONE <ZONENAME>`) et KSK(`dnssec-keygen -f KSK -a RSASHA256 -b <BITS> -n ZONE <ZONENAME>`) puis signer le zone(`dnssec-signzone -3 <salt> -A -N INCREMENT -o <zonename> -t <zonefilename>`).
 * la VPS peut recevoir du trafic depuis internet, qui peut être potentiellement dangeureux, donc il faut ouvrir seulement les ports nécessaires ( pour ouvrir un nouveau port: `sudo ufw allow <port>`
-* Si le site web b2b change d'IP il faut créer un nouveau utilisateur utilisé par ce site web pour pouvoir avoir accès à la DB : 
-CREATE USER '<nom_user>'@'<@IP>' IDENTIFIED BY '<le_mot_de_passe>';
-GRANT SELECT ON woodytoys.* TO '<nom_user>'@'<@IP>';
+* Si le site web b2b change d'IP il faut créer un nouveau utilisateur utilisé par ce site web pour pouvoir avoir accès à la DB : `CREATE USER '<nom_user>'@'<@IP>' IDENTIFIED BY '<le_mot_de_passe>';` 
+
+`GRANT SELECT ON woodytoys.* TO '<nom_user>'@'<@IP>';`
 * ...
 
 # En ce qui concerne les mises à jour
