@@ -1,10 +1,16 @@
 [Voir le schéma](https://www.figma.com/file/WE27iWD6sILDpLd6VhW4nR/Sch%C3%A9mas?node-id=0%3A1&t=GCHzcsPvTSwknlCq-1)
 
-![Infra](https://user-images.githubusercontent.com/32741920/225720268-41c78b3f-cb31-4983-a763-1585f12e91c4.png)
+![Infra](https://github.com/Amauryeen/EPHEC_projet_admin_2023/assets/114408499/73b4374e-cfbe-4d01-ad32-be6762ac9863)
+
 
 # Explications
 
 Le schéma montre tout d'abord l'hôte, le VPS utilisé pour faire tourner les conteneurs via Docker Engine. Ce VPS englobe la totalité des conteneurs qui seront utilisés. Il est connecté à un routeur (en Ethernet), qui lui est connecté à Internet. Ce dernier est quant à lui connecté à notre premier pare-feu qui gère l'accès à la DMZ. Un second pare-feu connecté directement au premier gère l'accès à l'Intranet de l'entreprise.
+
+* les ports 25, 143, 587, 993 seront liés avec le conteneur du mail.
+* le port 53 sera lié avec le soa externe
+* les ports 80 et 443 seront lié au conteneur web
+* le port 22 sera pour la connexion ssh.
 
 ## Conteneurs
 
