@@ -4,7 +4,7 @@ l'organisation des fichiers du SOA externe est la suivante:
 <details>
 <summary> organisation des configurations (SOA externe)</summary>
 <br>
-<img src="https://github.com/Amauryeen/EPHEC_projet_admin_2023/assets/114408499/54f604fc-c908-4ff7-b8ba-efa744fffb35">
+<img src="https://github.com/Amauryeen/EPHEC_projet_admin_2023/assets/114408499/cc1de482-a833-4922-9068-f0f1b2574fa8">
 </details>
 
 
@@ -27,7 +27,9 @@ l'organisation des fichiers du web publique est la suivante:
 <details>
 <summary> organisation des configurations (Web publique)</summary>
 <br>
-<img src="https://github.com/Amauryeen/EPHEC_projet_admin_2023/assets/114408499/51d2e09e-1356-452d-aaa6-8d1e0470eca7">
+<img src="https://github.com/Amauryeen/EPHEC_projet_admin_2023/assets/114408499/51958bb2-710b-492b-af8b-647a74c45bfc">
+
+
 </details>
 
 * les deux dossiers `b2b`et `www` contiennent un fichier `index.php` pour les pages web.
@@ -41,16 +43,16 @@ l'organisation des fichiers du m est la suivante:
 <details>
 <summary> organisation des configurations (mail)</summary>
 <br>
-<img src="https://github.com/Amauryeen/EPHEC_projet_admin_2023/assets/114408499/54f604fc-c908-4ff7-b8ba-efa744fffb35">
+<img src="https://github.com/Amauryeen/EPHEC_projet_admin_2023/assets/114408499/e864a967-7c8a-444c-ba0c-f8f633b9aa18">
 </details>
 
 * le dossier `messages_légitimes` contient deux exemples de messages légitimes qui est utilisé dans la formation de la base de données Bayes, il faut exécuter la commande `sa-learn --ham /app/data/messages_légitimes`
 * le dossier `messages_spam` contient deux exemples de messages spam qui est utilisé dans la formation de la base de données Bayes, il faut exécuter la commande `sa-learn --spam /app/data/messages_spam`
 * le dossier `dovecot` contient le fichier de configuration `dovecot.conf` et un fichier `users` qui contient les utilisateurs.
-* le dossier `postfix` contient un fichier de configuration `main.cf`, un fichier de configuration pour DKIM `opendkim.conf`, un fichier de configuration pour SPF `policyd-spf.conf`, un fichier `spamassassin_header_checks` qui est utilisé par SpamAssassin pour vérifier les en-têtes des messages et les comparer à des règles prédéfinies. Il permet de détecter et de marquer les messages potentiellement indésirables , un fichier `vmailbox`  utilisé par le serveur de messagerie pour définir la structure et les paramètres des boîtes aux lettres virtuelles. Il peut contenir des informations sur les utilisateurs, les chemins d'accès aux boîtes aux lettres, les quotas de stockage, etc..
-* le fichier `10-ssl.conf` est utilisé pour configurer les paramètres SSL (Secure Sockets Layer) pour le serveur de messagerie. Il peut inclure des informations sur les certificats SSL, les protocoles de sécurité pris en charge, les clés privées, etc
-* le fichier `15-mailboxes.conf`  s'agit d'un fichier de configuration utilisé par le serveur de messagerie pour définir les boîtes aux lettres (mailboxes) disponibles pour les utilisateurs. Il contenient des informations sur les chemins d'accès aux boîtes aux lettres, les autorisations d'accès, etc.
-* le fichier `50_custom_rules.cf` est utilisé par un serveur de messagerie pour définir des règles personnalisées de traitement des messages. Les règles définies dans ce fichier peuvent inclure des actions telles que le déplacement des messages vers des dossiers spécifiques, la suppression des messages, etc.
+* le dossier `postfix` contient un fichier de configuration `main.cf`, un fichier de configuration pour DKIM `opendkim.conf`, un fichier de configuration pour SPF `policyd-spf.conf`, un fichier `spamassassin_header_checks` qui est utilisé par SpamAssassin pour vérifier les en-têtes des messages et les comparer à des règles prédéfinies. Il permet de détecter et de marquer les messages potentiellement indésirables , un fichier `vmailbox`  utilisé par le serveur de messagerie pour définir la structure et les paramètres des boîtes aux lettres virtuelles. Il contient des informations sur les utilisateurs, les chemins d'accès aux boîtes aux lettres, les quotas de stockage, etc..
+* le fichier `10-ssl.conf` est utilisé pour configurer les paramètres SSL (Secure Sockets Layer) pour le serveur de messagerie. Il  inclut des informations sur les certificats SSL, les protocoles de sécurité pris en charge, les clés privées, etc
+* le fichier `15-mailboxes.conf`  s'agit d'un fichier de configuration utilisé par le serveur de messagerie pour définir les boîtes aux lettres (mailboxes) disponibles pour les utilisateurs. Il contient des informations sur les chemins d'accès aux boîtes aux lettres, les autorisations d'accès, etc.
+* le fichier `50_custom_rules.cf` est utilisé par un serveur de messagerie pour définir des règles personnalisées de traitement des messages. Les règles définies dans ce fichier  incluent des actions telles que le déplacement des messages vers des dossiers spécifiques, la suppression des messages, etc.
 * le fichier `fullchain.pem` contient la clé SSL/TLS publique.
 * le fichier `local.cf` utilisé par SpamAssassin, Il contient des paramètres spécifiques pour la configuration locale de SpamAssassin. Ce fichier permet de personnaliser les règles de filtrage et de définir des options spécifiques à votre environnement.
 * le fichier `mail.private`contient la clé privée (concernant DKIM)
