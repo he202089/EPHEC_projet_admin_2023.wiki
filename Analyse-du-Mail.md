@@ -59,6 +59,18 @@ PostFix : [8]  est gratuit flexible facile d’administration. SMTP uniquement. 
 
 Dovecot [4]  :gratuit facile d’administration documentation présente. IMAP(S) et Pop3(S) disponible. Protocol IMAP et POP3. Demande peu de ressources (donc moins de consomation et moins de CO2). Possibilité de sécurisation par SSL/TLS. Possibilité de mise en place d'anti spam avec SPAMASSASIN. Support facile de la gestion de quota par user. Emplacement des mails.Format maildir pour le stockage des mails
 
+## **Tableau Produits/critères:
+
+| Logiciel Serveur Mail | Prix | Documentation | Mises à Jour | DMARC, SPF, DKIM | SPAMASSASSIN |
+|-----------------------|------|---------------|--------------|-----------------|--------------|
+| surgeMail             | Payant | Assez Limitée | Non régulières | Prise en charge| Absent |
+| Agixen                | Payant | AssezLimitée | Variable | Prise en charge | Prise en charge |
+| Exim                  | Gratuit | peu présente | Variable | Prise en charge | Prise en charge |
+| PostFix               | Gratuit | Fortement présente | Régulières | Prise en charge | Prise en charge  |
+| Dovecot               | Gratuit | Fortement présente | Régulières | rise en charge | Prise en charge |
+
+
+
 ##  **Notre Solutions**:
 
 Compte tenu des exigences du client et de nos connaissances ainsi que des critères mentionné plus haut, nous avons également évalué d'autres options telles que EximMail et SurgeMail. Cependant, nous avons fini par choisir PostFix et Dovecot comme solution de serveur de messagerie. Les deux logiciels sont gratuits et bien documentés pour assurer une maintenance dans le temps. De plus, leur facilité de gestion est un gros plus pour notre équipe technique.
@@ -133,7 +145,7 @@ voici les inputs données:
 Quels sont les différentes choses à prendre en compte lors de l'installation d'un server mail.  
 A quoi faut-il faire attention pour implémenter un serveur mail.  
 Comment choisir son serveur mail pour une entreprise de type PME.  
-
+L'intérêt de mon utilisation est que pour une première recherche Chat GPT a pu me donner des pistes de recherche plus précise par apport à ma demande comparé à un moteur de recherche classique se basant uniquement sur des mot clés. Avec ses recherches, j'ai pu améliorer mes recherches en citant dans mes requêtes google des mots clés: comme comment commment mettre en place postfix et dovecot, chat gpt ma sorti la liste des solutions propriétaire et grâce à la combinaison avec google j'ai pu orienté mes choix. Chat Gpt ma aussi informé que dans les choses à prendre en compte était de faire des audits de sécurité de trouver une solution maintenue et à jour. 
 
 
 
