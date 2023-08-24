@@ -96,7 +96,7 @@ Vulnérabilités de l'OS<br/>
 **Dans le cadre de DDOS:**
 Isoler le trafic malveillant, en mettant en place des outils de filtrage qui détecte les attaques et bloque le trafic en fonction d'une adresse ip blacklisté ou d'un trafic anormal.
 
-Surveiller le trafic: Il existe des outils comme SolarWinds qui permettent de détecter et de prévenir les attaques DDoS en surveillantles journaux d'événements provenant de nombreuses sources, comme les pare-feu ou les routeurs.
+Surveiller le trafic: Il existe des outils comme SolarWinds qui permettent de détecter et de prévenir les attaques DDoS en surveillant les journaux d'événements provenant de nombreuses sources, comme les pare-feu ou les routeurs.
 
 Mettre en place un DNS load balancing: ça permet répartir la charge entre plusieurs serveurs DNS, par exemple via DNS Round Robin.
 
@@ -112,12 +112,15 @@ Mise en place d'un pare-feu et filtrer le trafic non autorisé. Mettre en place 
 **Attaques par cache poisoning:**
 Mettre en place DNSSEC : ce protocole qui permet de nous garantir l'intégrité et l'authenticité des réponses DNS en utilisant des signatures numériques
 
-**Vulnérabilités de l'OS:**: Pour ce type de vulnérabilité; Il faut mettre en place un firewall pour limiter l'acces au port dans ce cas si juste rajouter le SSH pour un acces distant. Mettre à jour l'os et les drivers, pour combler les Vulnérabilités de sécurité, noyau, pilotes, ... Mettre à jour les logiciel tiers, nottament ceux intégré à l'os.
+**Vulnérabilités de l'OS:**: Pour ce type de vulnérabilité; Il faut mettre en place un firewall pour limiter l'acces au port dans ce cas si juste rajouter le SSH pour un acces distant. Mettre à jour l'os et les drivers, pour combler les Vulnérabilités de sécurité, noyau, pilotes, ... Mettre à jour les logiciel tiers, notamment ceux intégré à l'os.
 
 
 # Mettre en place les contre-mesures:
 
 **Pour la zone interne soa et resolver:**
+ 
+Opter pour le filtrage de trafic : Établir des mécanismes de filtrage afin de repérer et stopper les requêtes nuisibles en se fondant sur des règles détectant des éventuelles actions inhabituelles, ou en se référant aux schémas typiques des attaques de type DoS.
+
 il faut mettre mettre à jour l'os et la version de bind 9 via aptitude. Mettre en place un pare-feu comme UFW et laisser les port 53 en tcp et udp ouvert uniquement. Dans le cadre de docker, il faut exposer le port 53 vers la machine hôte via expose en (tcp et udp) également.  
 
 
