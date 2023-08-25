@@ -5,11 +5,11 @@ Dans notre cas, il y a le soa interne, externe et le resolver mais pas seulement
 
 **Les configurations de serveur**: La configuration du serveur contient des informations sur la configuration et l'utilisation des serveurs DNS.
 
-**Les informations d'identification**:  Les informations d'identification permettent de se connecter au serveur qui contient le dns et faire d'éventuelle modification.
+**Les informations d'identification**:  Les informations d'identification permettent de se connecter au serveur qui contient le DNS et faire d'éventuelle modification.
 
 **Les enregistrements DNS**: Les enregistrements DNS contiennent des informations sur les noms de domaine, les adresses IP et les enregistrements de messagerie.
 
-**La réputation de l'entreprise**: Le dns est un des principal élément d'une entreprise sur internet. SI le client se rend compte de qu'il sont piègé du à une attaque comme du spoofing ou que le site est indisponible pour ddos. Le client va retenir que la société n'est pas fiable. En cas de spoofing, si le site est redirigé sur un site web ressemblantn un hameçonnage (fishing) peut être mis en place 
+**La réputation de l'entreprise**: Le DNS est un des principal élément d'une entreprise sur internet. SI le client se rend compte de qu'il sont piégé du à une attaque comme du spoofing ou que le site est indisponible pour ddos. Le client va retenir que la société n'est pas fiable. En cas de spoofing, si le site est redirigé sur un site web ressemblant un hameçonnage (phishing) peut être mis en place 
 
 
 # Quelles sont leurs vulnérabilités et les menaces qui en découlent?
@@ -151,6 +151,9 @@ Néanmoins, cette solution à un cout important entre 199.99(basic) $499.99(buis
 
 bibliographie: 
 https://www.cloudflare.com/fr-fr/learning/ddos/dns-amplification-ddos-attack/  
+
 https://www.ionos.fr/digitalguide/serveur/securite/dns-spoofing/  
+
 https://en.wikipedia.org/wiki/Cache_poisoning  
+
 [5]https://attack.mitre.org/tactics/TA0043/  
