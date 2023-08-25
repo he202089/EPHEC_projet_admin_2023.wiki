@@ -150,7 +150,7 @@ Néanmoins, cette solution à un cout important entre 199.99(basic) $499.99(buis
 <img width="519" alt="image" src="https://github.com/Amauryeen/EPHEC_projet_admin_2023/assets/64141240/406fc341-326f-4815-97a5-a10e65d46ae1">
 
 bibliographie: 
-https://www.cloudflare.com/fr-fr/learning/ddos/dns-amplification-ddos-attack/
-https://www.ionos.fr/digitalguide/serveur/securite/dns-spoofing/
-https://en.wikipedia.org/wiki/Cache_poisoning
-[5]https://attack.mitre.org/tactics/TA0043/
+https://www.cloudflare.com/fr-fr/learning/ddos/dns-amplification-ddos-attack/  
+https://www.ionos.fr/digitalguide/serveur/securite/dns-spoofing/  
+https://en.wikipedia.org/wiki/Cache_poisoning  
+[5]https://attack.mitre.org/tactics/TA0043/  
