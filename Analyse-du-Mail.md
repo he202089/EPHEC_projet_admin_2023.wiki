@@ -59,7 +59,7 @@ PostFix : [8]  est gratuit flexible facile d’administration. SMTP uniquement. 
 
 Dovecot [4]  :gratuit facile d’administration documentation présente. IMAP(S) et Pop3(S) disponible. Protocol IMAP et POP3. Demande peu de ressources (donc moins de consomation et moins de CO2). Possibilité de sécurisation par SSL/TLS. Possibilité de mise en place d'anti spam avec SPAMASSASIN. Support facile de la gestion de quota par user. Emplacement des mails.Format maildir pour le stockage des mails
 
-## **Tableau Produits/critères:
+## **Tableau Produits/critères:**
 
 | Logiciel Serveur Mail | Prix | Documentation | Mises à Jour | DMARC, SPF, DKIM | SPAMASSASSIN |
 |-----------------------|------|---------------|--------------|-----------------|--------------|
