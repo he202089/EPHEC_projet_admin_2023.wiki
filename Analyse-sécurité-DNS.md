@@ -30,7 +30,7 @@ Ils y a plusieurs type de vulnérabilités et de menaces comme : Attaques par d�
 
 **Attaques de reconnaissance** : le but est d’obtenir des informations sur le serveur physique, comme son réseaux via des scans de ports. Trouver l’os du serveur, des infos utilisateurs ou du social engineering.  
 
-[5]**Vulnérabilités de l’OS** : Un système d’exploitation peuvent posséder des vulnérabilités de sécurités. Comme des erreurs de programmations au sein de l’os. Des failles d’authentification qui permettent à l’attaquant de se faire passer pour un user via une faille.  
+**Vulnérabilités de l’OS** : Un système d’exploitation peuvent posséder des vulnérabilités de sécurités. Comme des erreurs de programmations au sein de l’os. Des failles d’authentification qui permettent à l’attaquant de se faire passer pour un user via une faille.  
 
 **Pour chaque menace, quels sont les risques associés ?** Risque = probabilité d’occurrence de la menace x impact de la menace :
 
@@ -112,7 +112,8 @@ Mise en place d'un pare-feu et filtrer le trafic non autorisé. Mettre en place 
 **Attaques par cache poisoning:**
 Mettre en place DNSSEC : ce protocole qui permet de nous garantir l'intégrité et l'authenticité des réponses DNS en utilisant des signatures numériques
 
-**Vulnérabilités de l'OS:**: Pour ce type de vulnérabilité; Il faut mettre en place un firewall pour limiter l'acces au port dans ce cas si juste rajouter le SSH pour un acces distant. Mettre à jour l'os et les drivers, pour combler les Vulnérabilités de sécurité, noyau, pilotes, ... Mettre à jour les logiciel tiers, notamment ceux intégré à l'os.
+**Vulnérabilités de l'OS:** 
+Pour ce type de vulnérabilité; Il faut mettre en place un firewall pour limiter l'acces au port dans ce cas si juste rajouter le SSH pour un acces distant. Mettre à jour l'os et les drivers, pour combler les Vulnérabilités de sécurité, noyau, pilotes, ... Mettre à jour les logiciel tiers, notamment ceux intégré à l'os.
 
 
 # Mettre en place les contre-mesures:
