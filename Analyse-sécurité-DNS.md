@@ -103,7 +103,7 @@ Mettre en place un DNS load balancing: ça permet répartir la charge entre plus
 **Pour Vulnérabilités du logiciel (bind 9):**<br/>
 En mettant à jour régulièrement BIND9, en limitant l'accès au logiciel et ses fichiers de configuration à certains utilisateur (comme Root) et en limitant l'accès au fichier physique avec CHmod
 
-**Attaques par déni de service (DoS): **
+**Attaques par déni de service (DoS):**
 Similaire aux attaques DDOS
 
 **Attaques de reconnaissance:**
