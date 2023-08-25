@@ -30,7 +30,7 @@ Ils y a plusieurs type de vulnérabilités et de menaces comme : Attaques par d�
 
 **Attaques de reconnaissance** : le but est d’obtenir des informations sur le serveur physique, comme son réseaux via des scans de ports. Trouver l’os du serveur, des infos utilisateurs ou du social engineering.  
 
-**Vulnérabilités de l’OS** : Un système d’exploitation peuvent posséder des vulnérabilités de sécurités. Comme des erreurs de programmations au sein de l’os. Des failles d’authentification qui permettent à l’attaquant de se faire passer pour un user via une faille.  
+[5]**Vulnérabilités de l’OS** : Un système d’exploitation peuvent posséder des vulnérabilités de sécurités. Comme des erreurs de programmations au sein de l’os. Des failles d’authentification qui permettent à l’attaquant de se faire passer pour un user via une faille.  
 
 **Pour chaque menace, quels sont les risques associés ?** Risque = probabilité d’occurrence de la menace x impact de la menace :
 
@@ -149,4 +149,8 @@ Il préviens en cas de traffic suspect ou anormal comme du ddos.
 Néanmoins, cette solution à un cout important entre 199.99(basic) $499.99(buisiness)/an pour un usage entreprise je mets ci-joint un tableau comparatif des différents plans.<br/>
 <img width="519" alt="image" src="https://github.com/Amauryeen/EPHEC_projet_admin_2023/assets/64141240/406fc341-326f-4815-97a5-a10e65d46ae1">
 
-
+bibliographie: 
+https://www.cloudflare.com/fr-fr/learning/ddos/dns-amplification-ddos-attack/
+https://www.ionos.fr/digitalguide/serveur/securite/dns-spoofing/
+https://en.wikipedia.org/wiki/Cache_poisoning
+[5]https://attack.mitre.org/tactics/TA0043/
