@@ -84,11 +84,18 @@ Elle permet d’y avoir accès sur Mac/Windows/Android/iOS/IpadsOS. Elle a des f
 
 
 ## Indications pour la configuration : 
-Il faut mettre à jour la machine ainsi que le gestionnaire de paquet
-Il faut tout d'abord installer postfix, ensuite il faut installer dovecot
-il faut modifier les fichiers de configuration en fonction du besoin. 
+Il faut mettre à jour la machine ainsi que le gestionnaire de paquet (Apt update && apt ugrade)
 
-Il faut installer Mysql ( table contenant les users)
+Installer postfix et dovecot et eventuellement mailutils. 
+
+**Paramétrez Postfix:** Définissez les options de base de Postfix, comme le certificat SSL, la génération des paramètres DH, la gestion et le stockage des mails, et les options SMTP pour l’envoi vers les clients. 
+
+**Paramétrez Dovecot:** Éditez le fichier /etc/dovecot/dovecot.conf et activez les protocoles Imap pour la récupération des mails et Lmtp pour la distribution des mails entre Postfix et Dovecot. 
+
+Adaptez aussi les fichiers de configuration comme 10-mail.conf, 10-auth.conf, auth-sql.conf.ext, dovecot-sql.conf.ext, 10-master.conf et 10-ssl.conf selon vos besoins. 
+
+**Vérifiez la configuration:** Assurez vous que les ports smtp et imap sont ouverts dans iptables et que les eventuels firewall laisse passer le trafic et testez la configuration.
+
 
 Pour terminer il faut ajouter dans un fichier de zone un enregistrement MX pour woodytoys.com,
 et d'autres en cname vers MX comme imap stmp et mail
@@ -104,18 +111,24 @@ et d'autres en cname vers MX comme imap stmp et mail
 
 ## Choix architecturaux: 
 
-Nous avons 3 zones où nous pouvons mettre nos services nécessaire au mail. La zone user,La Dmz, La Trusted Zone. La dmz est isolé du réseaux via un firewall.Ce qui peut éviter en cas de cyberattaques d'affecter le réseau interne de Woodytoys. La DMZ est la zone qui à un accès direct à internet ce qui est nécéssaire pour un server mail néamoins elle est controlée par un firewall laissant uniquement les port nécessaires ouvert vers l'extérieur exposés sur internet. En Général, un serveur mail est en DMZ (source cours admin 3 théorie de M. VANLEBERGHE)
+Nous avons 3 zones où nous pouvons mettre nos services nécessaire au mail. La zone user,La Dmz, La Trusted Zone. La dmz est isolé du réseaux via un firewall. Ce qui peut éviter en cas de cyberattaques d'affecter le réseau interne de Woodytoys. La DMZ est la zone qui à un accès direct à internet ce qui est nécéssaire pour un server mail néamoins elle est controlée par un firewall laissant uniquement les port nécessaires ouvert vers l'extérieur exposés sur internet. En Général, un serveur mail est en DMZ (source cours admin 3 théorie de M. VANLEBERGHE)
+
+
+La zone utilisateur (User Zone) représente l'espace où résident les utilisateurs finaux ayant besoin d'entrer en contact avec le service de messagerie (server mail). Elle est distincte de la DMZ grâce à un pare-feu qui trie les flux entrants et sortants en accord avec des règles de sécurité que l’on a configuré. Les échanges entre la zone utilisateur et la DMZ (Zone démilitarisée) se déroulent via le protocole SMTP et IMAP pour l'envoi et la réception de courriers électroniques. Pour la Zone de Confiance (Trusted Zone), elle héberge les serveurs/services internes de Woodytoys qui ne doivent pas être exposés sur Internet. Elle est sécurisée par un pare-feu qui entrave tout accès non autorisé depuis la DMZ ou la région utilisateur. Les communications entre la Zone de Confiance et la DMZ reposent sur le protocole IMAP, servant à synchroniser les courriers électroniques entre les clients mail interne et le serveur de messagerie.
+
 
 
 ### emplacement des mails et ajout d'user
 
-Emplacement des mails Postfix la liste d'attente pour les mails en envois se trouve dans  /var/spool/postfix/.  
-Pour l'emplacement des mails reçus sur les différentes boites, Dovecot les stock dans /var/mail/"nomdomaine"/"nomuser"[10]. 
-Néanmoins d'après la documentation de Dovecot en modifiant le paramètre mail_location dans /etc/dovecot/dovecot.conf 
+Emplacement des mails Postfix:
+- La liste d'attente pour les mails en envois se trouve dans /var/spool/postfix/.
+- Pour l'emplacement des mails reçus sur les différentes boites, Dovecot les stock dans /var/mail/"nomdomaine"/"nomuser"[10].
+- Néanmoins d'après la documentation de Dovecot en modifiant le paramètre mail_location dans /etc/dovecot/dovecot.conf.
 
-Pour ajouter un User, il faut d'abord ajouter un user à l'os et lui definir un mot de passe ensuite ajouter l'user dans la DB ou le fichier de conf /etc/dovecot/dovecot.conf.
-
-Dans postfix il faut aller dans le fichier /etc/postfix/virtual pour definir l'user et le relier à un alias mail
+Pour ajouter un User:
+- Il faut d'abord ajouter un user à l'os et lui definir un mot de passe.
+- Ensuite ajouter l'user dans la DB ou le fichier de conf /etc/dovecot/dovecot.conf.
+- Dans postfix il faut aller dans le fichier /etc/postfix/virtual
 
 
 
