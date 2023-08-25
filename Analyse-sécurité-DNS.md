@@ -149,11 +149,22 @@ Il préviens en cas de traffic suspect ou anormal comme du ddos.
 Néanmoins, cette solution à un cout important entre 199.99(basic) $499.99(buisiness)/an pour un usage entreprise je mets ci-joint un tableau comparatif des différents plans.<br/>
 <img width="519" alt="image" src="https://github.com/Amauryeen/EPHEC_projet_admin_2023/assets/64141240/406fc341-326f-4815-97a5-a10e65d46ae1">
 
-bibliographie: 
+
+
+Liens utilisé pour la recherche: 
+
+https://www.varonis.com/fr/blog/guide-de-securite-dns#:~:text=La%20sécurité%20des%20DNS%20comprend,autre%20endroit%20de%20votre%20réseau
+
+https://www.it-connect.fr/chapitres/dns-et-securite-quels-sont-les-risques/
+
+https://www.cloudflare.com/fr-fr/learning/dns/dns-security/
+
 https://www.cloudflare.com/fr-fr/learning/ddos/dns-amplification-ddos-attack/  
 
 https://www.ionos.fr/digitalguide/serveur/securite/dns-spoofing/  
 
 https://en.wikipedia.org/wiki/Cache_poisoning  
 
-[5]https://attack.mitre.org/tactics/TA0043/  
+https://attack.mitre.org/tactics/TA0043/  
+
+
